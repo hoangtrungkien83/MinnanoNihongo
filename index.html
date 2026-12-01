@@ -463,6 +463,18 @@ body.quizmode .nav{display:none!important}
 #ntpanel button{font:inherit;font-weight:700;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:10px;padding:7px 11px;cursor:pointer}
 #ntpanel button.pri{background:var(--accent);color:#fff;border-color:var(--accent)}
 .nti{border-top:1px solid var(--line);padding:8px 0;font-size:.92rem}.nti b{color:var(--accent)}.nti pre{white-space:pre-wrap;font:inherit;margin:4px 0}.nti .x{float:right;padding:2px 8px!important}
+
+#reading[hidden]{display:none}body.readmode #stage,body.readmode #nav,body.readmode .statline,body.readmode .bar,body.readmode .foot,body.readmode .panel>.seg,body.readmode .panel>.lrow,body.readmode .toolbar>:not(.vseg){display:none!important}
+#reading{margin-top:14px}.rchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.rchips button{font:inherit;font-weight:800;border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:999px;padding:6px 13px;cursor:pointer}
+.rchips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.rhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.rhead h2{margin:0;font-size:1.25rem}
+.rjp{font-size:1.45rem;line-height:2.4;margin:14px 0;padding:14px 16px;background:var(--soft);border-radius:14px}
+.ract,.rnav{display:flex;gap:8px;flex-wrap:wrap}.rnav{margin-top:16px;justify-content:space-between}
+.rb{font:inherit;font-weight:700;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:11px;padding:9px 14px;cursor:pointer}.rb.pri{background:var(--accent);color:#fff;border-color:var(--accent)}
+.rvi{margin-top:12px;padding:12px 14px;border-left:4px solid var(--accent);background:var(--soft);border-radius:0 12px 12px 0}
+.rvl{margin-top:12px;font-size:.95rem}.rvl div{padding:4px 0;border-bottom:1px dashed var(--line)}.rvl b{font-size:1.05rem}
 </style>
 </head>
 <body>
@@ -499,7 +511,7 @@ body.quizmode .nav{display:none!important}
     </div>
 
     <div class="toolbar" id="toolbar">
-      <div class="vseg" id="views"><button data-view="card" class="on">Lật thẻ</button><button data-view="list">Bảng xem nhanh</button><button id="qzbtn" type="button">Trắc nghiệm</button></div>
+      <div class="vseg" id="views"><button data-view="card" class="on">Lật thẻ</button><button data-view="list">Bảng xem nhanh</button><button id="qzbtn" type="button">Trắc nghiệm</button><button id="rdbtn" type="button">Bài đọc</button></div>
       <select id="dir" title="Mặt trước của thẻ từ vựng"><option value="jp">Mặt trước: Nhật</option><option value="vi">Mặt trước: Việt</option></select>
       <label class="sw"><input type="checkbox" id="furi" checked> Furigana</label>
       <label class="sw only-list"><input type="checkbox" id="exs" checked> Ví dụ</label>
@@ -514,7 +526,17 @@ body.quizmode .nav{display:none!important}
   <div class="bar"><i id="barfill"></i></div>
 
   <section id="quiz" hidden></section>
-  <section id="reading"><h2>📖 Đọc hiểu cuối mỗi bài</h2><p class="rhint">Đọc đoạn văn, thử tự dịch rồi bấm “Xem bản dịch”.</p><div id="rlist"></div></section>
+  <section id="reading" hidden>
+    <div class="rchips" id="rchips"></div>
+    <article class="rcard">
+      <div class="rhead"><h2 id="rtitle"></h2><span class="rhint">Đọc → tự dịch → bấm “Xem bản dịch”</span></div>
+      <div class="rjp" id="rjp"></div>
+      <div class="ract"><button type="button" id="rtr" class="rb pri">Xem bản dịch</button><button type="button" id="rvo" class="rb">Từ vựng bài này</button></div>
+      <div class="rvi" id="rvi" hidden></div>
+      <div class="rvl" id="rvl" hidden></div>
+      <div class="rnav"><button type="button" class="rb" id="rprev">◀ Bài trước</button><button type="button" class="rb" id="rnext">Bài sau ▶</button></div>
+    </article>
+  </section>
   <main id="stage"></main>
 
   <div class="nav" id="nav">
@@ -2080,7 +2102,39 @@ document.addEventListener("keydown",e=>{
 </div>
 <script>document.querySelector(".hero").appendChild(document.getElementById("views"))
 const READ={"1": ["私{わたし}は マイク・ミラーです。アメリカ人{じん}です。会社員{かいしゃいん}です。\nあの 人{ひと}は サントスさんです。ブラジル人{じん}です。先生{せんせい}じゃ ありません。エンジニアです。", "Tôi là Mike Miller. Tôi là người Mỹ, nhân viên công ty.\nNgười kia là anh Santos, người Brazil. Anh ấy không phải giáo viên mà là kỹ sư."], "2": ["これは 私{わたし}の 辞書{じしょ}です。それは 日本語{にほんご}の 本{ほん}ですか。\nいいえ、英語{えいご}の 本です。あれは だれの かばんですか。ミラーさんのです。", "Đây là từ điển của tôi. Đó là sách tiếng Nhật à? Không, là sách tiếng Anh.\nCái kia là cặp của ai? Của anh Miller."], "3": ["ここは デパートです。食堂{しょくどう}は 八階{はっかい}です。電話{でんわ}は あそこです。\nこの くつは イタリアのです。いくらですか。三万円{さんまんえん}です。", "Đây là cửa hàng bách hóa. Nhà ăn ở tầng 8. Điện thoại ở đằng kia.\nĐôi giày này của Ý. Bao nhiêu tiền? 30.000 yên."], "4": ["私{わたし}は 毎朝{まいあさ} 六時{ろくじ}に 起{お}きます。九時{くじ}から 五時{ごじ}まで 働{はたら}きます。\n夜{よる}、テレビを 見{み}ます。十一時{じゅういちじ}に 寝{ね}ます。きのうは 働きませんでした。", "Mỗi sáng tôi dậy lúc 6 giờ. Tôi làm việc từ 9 giờ đến 5 giờ.\nBuổi tối tôi xem tivi, 11 giờ đi ngủ. Hôm qua tôi đã không làm việc."], "5": ["私は 十二月{じゅうにがつ}に 日本{にほん}へ 来{き}ました。飛行機{ひこうき}で 来ました。\n来週{らいしゅう}の 日曜日{にちようび}、友達{ともだち}と 大阪{おおさか}へ 行{い}きます。電車{でんしゃ}で 行きます。", "Tôi đã đến Nhật vào tháng 12, đi bằng máy bay.\nChủ nhật tuần sau tôi sẽ đi Osaka cùng bạn, đi bằng tàu điện."], "6": ["きょうは 日曜日{にちようび}です。朝{あさ}、公園{こうえん}で 友達{ともだち}と テニスを します。\nそれから 喫茶店{きっさてん}で コーヒーを 飲{の}みます。午後{ごご}、映画{えいが}を 見{み}ませんか。いっしょに 行{い}きましょう。", "Hôm nay là Chủ nhật. Buổi sáng tôi chơi tennis với bạn ở công viên.\nSau đó uống cà phê ở quán. Buổi chiều đi xem phim không? Cùng đi nhé."], "7": ["誕生日{たんじょうび}に 友達{ともだち}に 時計{とけい}を もらいました。\n私{わたし}は 母{はは}に 花{はな}を あげました。もう 日本語{にほんご}の 手紙{てがみ}を 書{か}きましたか。いいえ、まだです。", "Vào sinh nhật, tôi nhận được đồng hồ từ bạn.\nTôi tặng hoa cho mẹ. Bạn đã viết thư bằng tiếng Nhật chưa? Chưa, vẫn chưa."], "8": ["京都{きょうと}は 静{しず}かで きれいな 町{まち}です。人{ひと}は 親切{しんせつ}です。\n食{た}べ物{もの}は おいしいですが、ちょっと 高{たか}いです。あまり 大{おお}きい 町じゃ ありません。", "Kyoto là thành phố yên tĩnh và đẹp. Người dân thân thiện.\nĐồ ăn ngon nhưng hơi đắt. Không phải thành phố quá lớn."], "9": ["私{わたし}は 音楽{おんがく}が 好{す}きです。歌{うた}も 好きですが、上手{じょうず}じゃ ありません。\nあしたは 時間{じかん}が ありませんから、パーティーへ 行{い}きません。友達{ともだち}と 約束{やくそく}が ありますから。", "Tôi thích âm nhạc. Cũng thích hát nhưng hát không giỏi.\nNgày mai không có thời gian nên tôi không đi tiệc, vì có hẹn với bạn."], "10": ["私{わたし}の 部屋{へや}に つくえと いすが あります。つくえの 上{うえ}に パソコンが あります。\nいすの 下{した}に 猫{ねこ}が います。うちの 近{ちか}くに 公園{こうえん}が あります。", "Trong phòng tôi có bàn và ghế. Trên bàn có máy tính.\nDưới ghế có con mèo. Gần nhà có công viên."], "11": ["私{わたし}は 五人{ごにん}家族{かぞく}です。兄{あに}が 一人{ひとり}、妹{いもうと}が 一人 います。\nうちから 会社{かいしゃ}まで 電車{でんしゃ}で 三十分{さんじゅっぷん} かかります。一週間{いっしゅうかん}に 二回{にかい} テニスを します。", "Gia đình tôi có 5 người, 1 anh trai và 1 em gái.\nTừ nhà đến công ty đi tàu mất 30 phút. Một tuần tôi chơi tennis 2 lần."], "12": ["きのうは 雨{あめ}でした。寒{さむ}かったです。日本{にほん}の 夏{なつ}は 私{わたし}の 国{くに}より 暑{あつ}いです。\n日本で 京都{きょうと}が いちばん 好きです。", "Hôm qua trời mưa và lạnh. Mùa hè Nhật nóng hơn nước tôi.\nỞ Nhật, tôi thích Kyoto nhất."], "13": ["来月{らいげつ}、休{やす}みが あります。私{わたし}は 京都{きょうと}へ 友達{ともだち}に 会{あ}いに 行{い}きたいです。\n新{あたら}しい かばんが ほしいです。京都で 買{か}い物{もの}したいです。", "Tháng sau tôi có kỳ nghỉ. Tôi muốn đến Kyoto để gặp bạn.\nTôi muốn có cái cặp mới, và muốn mua sắm ở Kyoto."], "14": ["今{いま}、雨{あめ}が 降{ふ}って います。すみません、かさを 貸{か}して ください。\n駅{えき}まで まっすぐ 行{い}って、右{みぎ}へ 曲{ま}がって ください。ミラーさんは 今 電話{でんわ}を かけて います。", "Bây giờ trời đang mưa. Xin lỗi, cho tôi mượn ô.\nHãy đi thẳng đến ga rồi rẽ phải. Anh Miller đang gọi điện."], "15": ["ここで 写真{しゃしん}を 撮{と}っても いいです。でも、たばこを 吸{す}っては いけません。\n私{わたし}は 結婚{けっこん}して います。大阪{おおさか}に 住{す}んで います。", "Ở đây được chụp ảnh. Nhưng không được hút thuốc.\nTôi đã kết hôn. Tôi đang sống ở Osaka."]};
-document.getElementById('rlist').innerHTML=Object.keys(READ).map(function(n){var r=READ[n];return '<details><summary>Bài '+n+'</summary><div class="rjp">'+fmt(r[0])+'</div><details><summary>Xem bản dịch</summary><div class="rvi">'+fmt(r[1])+'</div></details></details>'}).join('');
+
+(function(){
+var $r=function(i){return document.getElementById(i)},B=document.body,cur=1;
+function draw(){
+  var r=READ[cur];
+  $r("rchips").innerHTML=Object.keys(READ).map(function(n){return '<button type="button" data-n="'+n+'"'+(+n===cur?' class="on"':'')+'>Bài '+n+'</button>'}).join("");
+  $r("rtitle").textContent="Bài "+cur;$r("rjp").innerHTML=fmt(r[0]);
+  $r("rvi").innerHTML=fmt(r[1]);$r("rvi").hidden=true;$r("rtr").textContent="Xem bản dịch";
+  $r("rvl").innerHTML=V.filter(function(x){return x.l===cur}).map(function(x){return '<div><b>'+esc(x.k)+'</b> ('+esc(x.r)+') – '+esc(x.m)+'</div>'}).join("");$r("rvl").hidden=true;
+}
+function go(n){cur=Math.max(1,Math.min(15,n));draw()}
+function show(){
+  var q=document.getElementById("qzbtn");
+  if(B.classList.contains("quizmode"))document.querySelector("[data-view=card]").click();
+  B.classList.add("readmode");$r("reading").hidden=false;
+  document.querySelectorAll("#views button").forEach(function(b){b.classList.toggle("on",b.id==="rdbtn")});draw();window.scrollTo(0,0);
+}
+function hide(){B.classList.remove("readmode");$r("reading").hidden=true;$r("rdbtn").classList.remove("on")}
+$r("rdbtn").onclick=show;
+document.querySelectorAll("[data-view]").forEach(function(b){b.addEventListener("click",hide)});
+$r("qzbtn").addEventListener("click",hide);
+$r("rchips").onclick=function(e){var n=e.target.getAttribute("data-n");if(n)go(+n)};
+$r("rtr").onclick=function(){var h=$r("rvi").hidden;$r("rvi").hidden=!h;this.textContent=h?"Ẩn bản dịch":"Xem bản dịch"};
+$r("rvo").onclick=function(){$r("rvl").hidden=!$r("rvl").hidden};
+$r("rprev").onclick=function(){go(cur-1)};$r("rnext").onclick=function(){go(cur+1)};
+window.addEventListener("keydown",function(e){
+  if(!B.classList.contains("readmode")||e.ctrlKey||e.metaKey||e.altKey)return;
+  var t=e.target.tagName;if(t==="INPUT"||t==="TEXTAREA"||t==="SELECT")return;
+  if(e.key==="ArrowRight"){go(cur+1);e.stopPropagation();e.preventDefault()}
+  else if(e.key==="ArrowLeft"){go(cur-1);e.stopPropagation();e.preventDefault()}
+  else if(e.key===" "||e.key==="Enter"){e.stopPropagation()}
+},true);
+})();
 
 (function(){
 var KEY="minna_notes_v1",notes=[];
