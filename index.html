@@ -8,10 +8,10 @@
 <meta name="theme-color" content="#0a1322" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Minna 1–15">
+<meta name="apple-mobile-web-app-title" content="Minna 1–25">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="format-detection" content="telephone=no">
-<title>Flashcards Minna no Nihongo – Sơ cấp – Bài 1–15</title>
+<title>Flashcards Minna no Nihongo – Sơ cấp – Bài 1–25</title>
 <style>
 :root{
   --bg:#faf6ee;--card:#ffffff;--ink:#2a2622;--mute:#7a7266;--line:#e8e0d0;--soft:#f4eee1;
@@ -449,39 +449,30 @@ body.quizmode .nav{display:none!important}
   body:not(.quizmode) .app{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 }
 
-#reading{margin-top:22px}body.quizmode #reading{display:none}#reading h2{font-size:1.1rem}.rhint{color:var(--mute);font-size:.85rem}
-#reading details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:8px 0}#reading summary{font-weight:800;cursor:pointer}
-.rjp{font-size:1.15rem;line-height:2.1;margin:8px 0}.rvi{color:var(--mute);margin-top:6px}
-
-#ntbtn{position:fixed;right:14px;bottom:calc(128px + env(safe-area-inset-bottom));z-index:40;border:0;border-radius:999px;padding:11px 16px;font:inherit;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:var(--shadow);cursor:pointer}
-#ntpanel{position:fixed;right:14px;bottom:calc(178px + env(safe-area-inset-bottom));z-index:40;width:min(680px,calc(100vw - 28px));max-height:82vh;font-size:1.05rem;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--shadow)}
-#ntpanel[hidden]{display:none}
-#ntpanel.big{inset:12px;width:auto;max-height:none;bottom:12px;right:12px}#ntpanel.big textarea{min-height:48vh}#ntpanel kbd{background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:0 5px;font-size:.8em}
-#ntpanel h3{margin:0 0 8px;font-size:1rem}#ntpanel .r{display:flex;gap:6px;margin-bottom:8px}
-#ntpanel select,#ntpanel input,#ntpanel textarea{font:inherit;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:7px 9px}
-#ntpanel select,#ntpanel input{flex:1;min-width:0}#ntpanel textarea{width:100%;min-height:280px;font-size:1.05rem;line-height:1.6;resize:vertical}
-#ntpanel button{font:inherit;font-weight:700;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:10px;padding:7px 11px;cursor:pointer}
-#ntpanel button.pri{background:var(--accent);color:#fff;border-color:var(--accent)}
-.nti{border-top:1px solid var(--line);padding:8px 0;font-size:.92rem}.nti b{color:var(--accent)}.nti pre{white-space:pre-wrap;font:inherit;margin:4px 0}.nti .x{float:right;padding:2px 8px!important}
-
-#reading[hidden]{display:none}body.readmode #stage,body.readmode #nav,body.readmode .statline,body.readmode .bar,body.readmode .foot,body.readmode .panel>.seg,body.readmode .panel>.lrow,body.readmode .toolbar>:not(.vseg){display:none!important}
-#reading{margin-top:14px}.rchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-.rchips button{font:inherit;font-weight:800;border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:999px;padding:6px 13px;cursor:pointer}
-.rchips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.rcard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
-.rhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.rhead h2{margin:0;font-size:1.25rem}
-.rjp{font-size:1.45rem;line-height:2.4;margin:14px 0;padding:14px 16px;background:var(--soft);border-radius:14px}
-.ract,.rnav{display:flex;gap:8px;flex-wrap:wrap}.rnav{margin-top:16px;justify-content:space-between}
-.rb{font:inherit;font-weight:700;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:11px;padding:9px 14px;cursor:pointer}.rb.pri{background:var(--accent);color:#fff;border-color:var(--accent)}
-.rvi{margin-top:12px;padding:12px 14px;border-left:4px solid var(--accent);background:var(--soft);border-radius:0 12px 12px 0}
-.rvl{margin-top:12px;font-size:.95rem}.rvl div{padding:4px 0;border-bottom:1px dashed var(--line)}.rvl b{font-size:1.05rem}
+#trans{padding-bottom:30px}
+#trans .tseg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--soft);padding:4px;border-radius:14px;margin:0 0 12px}
+#trans .tseg button{border:0;background:transparent;color:var(--mute);padding:11px 4px;border-radius:11px;font:inherit;font-weight:800;cursor:pointer}
+#trans .tseg button.on{background:var(--card);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.12)}
+#trans .tq{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:12px}
+#trans .tn{font-size:.75rem;font-weight:800;color:var(--lc,#e4572e)}
+#trans .tp{font-size:1.1rem;font-weight:600;margin:4px 0 10px;line-height:1.75}
+#trans textarea{width:100%;min-height:76px;resize:vertical;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px;padding:10px}
+#trans textarea:focus{outline:none;border-color:var(--accent)}
+#trans .trow{display:flex;gap:8px;margin-top:8px}
+#trans .trow button{flex:1;min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--soft);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+#trans .ta{display:none;margin-top:10px;background:var(--soft);border-left:4px solid var(--ok);border-radius:10px;padding:10px 12px}
+#trans .ta.show{display:block}
+#trans details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:4px 14px 10px;margin-bottom:12px}
+#trans summary{font-weight:800;padding:10px 0;cursor:pointer}
+#trans .gh{font-weight:800;margin:12px 0 4px;color:var(--lc,#e4572e)}
+#trans .tnote{color:var(--mute);font-size:.9rem;margin:8px 0}
 </style>
 </head>
 <body>
 <div class="app">
   <header class="hero">
     <div class="logo">み</div>
-    <div><h1>Minna no Nihongo · Sơ cấp · Bài 1–15</h1><p>Flashcards từ vựng · ngữ pháp · Hán tự (âm Hán Việt)</p></div>
+    <div><h1>Minna no Nihongo · Sơ cấp · Bài 1–25</h1><p>Flashcards từ vựng · ngữ pháp · Hán tự (âm Hán Việt)</p></div>
   </header>
 
   <section class="panel">
@@ -511,7 +502,7 @@ body.quizmode .nav{display:none!important}
     </div>
 
     <div class="toolbar" id="toolbar">
-      <div class="vseg" id="views"><button data-view="card" class="on">Lật thẻ</button><button data-view="list">Bảng xem nhanh</button><button id="qzbtn" type="button">Trắc nghiệm</button><button id="rdbtn" type="button">Bài đọc</button></div>
+      <div class="vseg" id="views"><button data-view="card" class="on">Lật thẻ</button><button data-view="list">Bảng xem nhanh</button><button id="qzbtn" type="button">Trắc nghiệm</button><button id="tzbtn" type="button">Dịch câu</button></div>
       <select id="dir" title="Mặt trước của thẻ từ vựng"><option value="jp">Mặt trước: Nhật</option><option value="vi">Mặt trước: Việt</option></select>
       <label class="sw"><input type="checkbox" id="furi" checked> Furigana</label>
       <label class="sw only-list"><input type="checkbox" id="exs" checked> Ví dụ</label>
@@ -526,17 +517,7 @@ body.quizmode .nav{display:none!important}
   <div class="bar"><i id="barfill"></i></div>
 
   <section id="quiz" hidden></section>
-  <section id="reading" hidden>
-    <div class="rchips" id="rchips"></div>
-    <article class="rcard">
-      <div class="rhead"><h2 id="rtitle"></h2><span class="rhint">Đọc → tự dịch → bấm “Xem bản dịch”</span></div>
-      <div class="rjp" id="rjp"></div>
-      <div class="ract"><button type="button" id="rtr" class="rb pri">Xem bản dịch</button><button type="button" id="rvo" class="rb">Từ vựng bài này</button></div>
-      <div class="rvi" id="rvi" hidden></div>
-      <div class="rvl" id="rvl" hidden></div>
-      <div class="rnav"><button type="button" class="rb" id="rprev">◀ Bài trước</button><button type="button" class="rb" id="rnext">Bài sau ▶</button></div>
-    </article>
-  </section>
+  <section id="trans" hidden></section>
   <main id="stage"></main>
 
   <div class="nav" id="nav">
@@ -566,7 +547,17 @@ const LES=[
  {n:12,t:"Quá khứ · So sánh",c:"#12a08a"},
  {n:13,t:"Mong muốn · Mục đích",c:"#c04a8f"},
  {n:14,t:"Thể て · Nhờ vả",c:"#4c7ad9"},
- {n:15,t:"Cho phép · Trạng thái",c:"#8c6d2f"}
+ {n:15,t:"Cho phép · Trạng thái",c:"#8c6d2f"},
+ {n:16,t:"Thể て nối câu · Thứ tự hành động",c:"#e4572e"},
+ {n:17,t:"Thể ない · Nghĩa vụ · Không cần",c:"#2e86de"},
+ {n:18,t:"Thể từ điển · Khả năng · Sở thích",c:"#1fa97a"},
+ {n:19,t:"Thể た · Kinh nghiệm · Liệt kê",c:"#8e5bd9"},
+ {n:20,t:"Thể thường · Văn nói thân mật",c:"#e0508a"},
+ {n:21,t:"Trích dẫn · Suy đoán",c:"#c98a00"},
+ {n:22,t:"Mệnh đề bổ nghĩa danh từ",c:"#0f9db0"},
+ {n:23,t:"Khi · Cứ ～ là ～",c:"#7fa11b"},
+ {n:24,t:"Làm giúp · Cho nhận hành động",c:"#5a67d8"},
+ {n:25,t:"Giả định · Nhượng bộ",c:"#64748b"}
 ];
 
 /* ============ DỮ LIỆU ============
@@ -1024,176 +1015,6 @@ v(15,"歯医者","はいしゃ","Danh từ","nha sĩ","歯 XỈ; 医 Y; 者 GI�
 v(15,"ご家族","ごかぞく","Danh từ","gia đình (của người khác)","家 GIA; 族 TỘC","ご家族{かぞく}は 何人{なんにん}ですか。|Gia đình bạn có mấy người?");
 
 /* ============ NGỮ PHÁP ============ */
-
-/* ---------- TỪ VỰNG BỔ SUNG (rà soát theo giáo trình) ---------- */
-v(6,"パン","パン","Danh từ","bánh mì","","");
-v(6,"お酒","おさけ","Danh từ","rượu","","");
-v(6,"お茶","おちゃ","Danh từ","trà","","");
-v(6,"肉","にく","Danh từ","thịt","","");
-v(6,"果物","くだもの","Danh từ","hoa quả","","");
-v(6,"水","みず","Danh từ","nước","","");
-v(6,"牛乳","ぎゅうにゅう","Danh từ","sữa","","");
-v(6,"朝ご飯","あさごはん","Danh từ","bữa sáng","","");
-v(6,"昼ご飯","ひるごはん","Danh từ","bữa trưa","","");
-v(6,"晩ご飯","ばんごはん","Danh từ","bữa tối","","");
-v(6,"写真","しゃしん","Danh từ","ảnh","","");
-v(6,"手紙","てがみ","Danh từ","thư","","");
-v(6,"レポート","レポート","Danh từ","báo cáo","","");
-v(6,"テニス","テニス","Danh từ","tennis","","");
-v(6,"サッカー","サッカー","Danh từ","bóng đá","","");
-v(6,"花見","はなみ","Danh từ","ngắm hoa anh đào","","");
-v(6,"吸います","すいます","Động từ nhóm I","hút (thuốc)","","");
-v(6,"(たばこを)吸います","すいます","Động từ nhóm I","hút thuốc","","");
-v(6,"ちょっと","ちょっと","Phó từ","một chút","","");
-v(6,"それから","それから","Phó từ","sau đó","","");
-v(7,"はさみ","はさみ","Danh từ","cái kéo","","");
-v(7,"紙","かみ","Danh từ","giấy","","");
-v(7,"ファクス","ファクス","Danh từ","fax","","");
-v(7,"パソコン","パソコン","Danh từ","máy tính cá nhân","","");
-v(7,"ワープロ","ワープロ","Danh từ","máy đánh chữ","","");
-v(7,"携帯","けいたい","Danh từ","điện thoại di động","","");
-v(7,"お金","おかね","Danh từ","tiền","","");
-v(7,"クリスマス","クリスマス","Danh từ","Giáng sinh","","");
-v(7,"プレゼント","プレゼント","Danh từ","quà tặng","","");
-v(7,"お祝い","おいわい","Danh từ","quà mừng","","");
-v(7,"箸","はし","Danh từ","đũa","","");
-v(7,"スプーン","スプーン","Danh từ","thìa","","");
-v(7,"ナイフ","ナイフ","Danh từ","dao","","");
-v(7,"フォーク","フォーク","Danh từ","nĩa","","");
-v(7,"電話をかけます","でんわをかけます","Động từ nhóm III","gọi điện thoại","","");
-v(7,"これから","これから","Phó từ","từ bây giờ","","");
-v(7,"いらっしゃい","いらっしゃい","Phó từ","chào mừng (đã đến)","","");
-v(8,"ハンサム","ハンサム","Tính từ đuôi な","đẹp trai","","");
-v(8,"元気","げんき","Tính từ đuôi な","khỏe","","");
-v(8,"にぎやか","にぎやか","Tính từ đuôi な","náo nhiệt","","");
-v(8,"長い","ながい","Tính từ đuôi い","dài","","");
-v(8,"短い","みじかい","Tính từ đuôi い","ngắn","","");
-v(8,"重い","おもい","Tính từ đuôi い","nặng","","");
-v(8,"軽い","かるい","Tính từ đuôi い","nhẹ","","");
-v(8,"いい","いい","Tính từ đuôi い","tốt","","");
-v(8,"おもしろい","おもしろい","Tính từ đuôi い","thú vị","","");
-v(8,"かわいい","かわいい","Tính từ đuôi い","dễ thương","","");
-v(8,"古い","ふるい","Tính từ đuôi い","cũ","","");
-v(8,"悪い","わるい","Tính từ đuôi い","xấu","","");
-v(8,"甘い","あまい","Tính từ đuôi い","ngọt","","");
-v(8,"辛い","からい","Tính từ đuôi い","cay","","");
-v(8,"低い","ひくい","Tính từ đuôi い","thấp","","");
-v(8,"若い","わかい","Tính từ đuôi い","trẻ","","");
-v(8,"桜","さくら","Danh từ","hoa anh đào","","");
-v(8,"山","やま","Danh từ","núi","","");
-v(8,"町","まち","Danh từ","thị trấn","","");
-v(8,"食べ物","たべもの","Danh từ","đồ ăn","","");
-v(8,"車","くるま","Danh từ","xe ô tô","","");
-v(8,"ところ","ところ","Danh từ","nơi","","");
-v(8,"寮","りょう","Danh từ","ký túc xá","","");
-v(8,"勉強","べんきょう","Danh từ","việc học","","");
-v(8,"生活","せいかつ","Danh từ","cuộc sống","","");
-v(8,"仕事","しごと","Danh từ","công việc","","");
-v(8,"どう","どう","Phó từ","thế nào","","");
-v(8,"どんな～","どんな","Phó từ","~ như thế nào","","");
-v(8,"そして","そして","Phó từ","và (nối câu)","","");
-v(9,"いろいろ","いろいろ","Danh từ","nhiều loại","","");
-v(9,"スポーツ","スポーツ","Danh từ","thể thao","","");
-v(9,"野球","やきゅう","Danh từ","bóng chày","","");
-v(9,"ダンス","ダンス","Danh từ","nhảy","","");
-v(9,"ゴルフ","ゴルフ","Danh từ","golf","","");
-v(9,"パーティー","パーティー","Danh từ","bữa tiệc","","");
-v(9,"お菓子","おかし","Danh từ","bánh kẹo","","");
-v(9,"ケーキ","ケーキ","Danh từ","bánh ngọt","","");
-v(9,"字","じ","Danh từ","chữ","","");
-v(9,"漢字","かんじ","Danh từ","chữ Hán","","");
-v(9,"宿題","しゅくだい","Danh từ","bài tập về nhà","","");
-v(9,"よく","よく","Phó từ","rõ","","");
-v(9,"だいたい","だいたい","Phó từ","đại khái","","");
-v(9,"たくさん","たくさん","Phó từ","nhiều","","");
-v(9,"早く","はやく","Phó từ","sớm","","");
-v(9,"残念","ざんねん","Phó từ","tiếc quá","","");
-v(9,"ああ","ああ","Phó từ","à","","");
-v(10,"ホテル","ホテル","Danh từ","khách sạn","","");
-v(10,"空港","くうこう","Danh từ","sân bay","","");
-v(10,"海","うみ","Danh từ","biển","","");
-v(10,"物","もの","Danh từ","đồ vật","","");
-v(10,"本棚","ほんだな","Danh từ","giá sách","","");
-v(10,"冷蔵庫","れいぞうこ","Danh từ","tủ lạnh","","");
-v(10,"ポスト","ポスト","Danh từ","hòm thư","","");
-v(10,"ドア","ドア","Danh từ","cánh cửa","","");
-v(10,"窓","まど","Danh từ","cửa sổ","","");
-v(10,"動物","どうぶつ","Danh từ","động vật","","");
-v(10,"子ども","こども","Danh từ","trẻ em","","");
-v(10,"右","みぎ","Danh từ","phải","","");
-v(10,"左","ひだり","Danh từ","trái","","");
-v(10,"外","そと","Danh từ","bên ngoài","","");
-v(10,"向こう","むこう","Danh từ","phía bên kia","","");
-v(10,"東","ひがし","Danh từ","đông","","");
-v(10,"西","にし","Danh từ","tây","","");
-v(10,"南","みなみ","Danh từ","nam","","");
-v(10,"北","きた","Danh từ","bắc","","");
-v(10,"～や～","や","Danh từ","~ và ~ (liệt kê)","","");
-v(11,"りんご","りんご","Danh từ","táo","","");
-v(11,"みかん","みかん","Danh từ","quýt","","");
-v(11,"サンドイッチ","サンドイッチ","Danh từ","bánh sandwich","","");
-v(11,"カレー","カレー","Danh từ","cà ri","","");
-v(11,"アイスクリーム","アイスクリーム","Danh từ","kem","","");
-v(11,"封筒","ふうとう","Danh từ","phong bì","","");
-v(11,"はがき","はがき","Danh từ","bưu thiếp","","");
-v(11,"航空便","こうくうびん","Danh từ","thư máy bay","","");
-v(11,"船便","ふなびん","Danh từ","thư đường biển","","");
-v(11,"速達","そくたつ","Danh từ","chuyển phát nhanh","","");
-v(11,"両親","りょうしん","Danh từ","bố mẹ","","");
-v(11,"外国人","がいこくじん","Danh từ","người nước ngoài","","");
-v(11,"(喫茶店に)入ります","はいります","Động từ nhóm I","vào quán","","");
-v(11,"いくつ","いくつ","Phó từ","bao nhiêu cái","","");
-v(11,"何～","なん","Phó từ","bao nhiêu ~","","");
-v(11,"ひとり","ひとり","Phó từ","1 người","","");
-v(11,"ふたり","ふたり","Phó từ","2 người","","");
-v(11,"いちども","いちども","Phó từ","chưa lần nào","","");
-v(12,"祭り","まつり","Danh từ","lễ hội","","");
-v(12,"花火","はなび","Danh từ","pháo hoa","","");
-v(12,"展覧会","てんらんかい","Danh từ","triển lãm","","");
-v(12,"夏休み","なつやすみ","Danh từ","nghỉ hè","","");
-v(12,"世界","せかい","Danh từ","thế giới","","");
-v(12,"季節","きせつ","Danh từ","mùa","","");
-v(12,"暖かい","あたたかい","Tính từ đuôi い","ấm áp","","");
-v(12,"涼しい","すずしい","Tính từ đuôi い","mát mẻ","","");
-v(12,"冷たい","つめたい","Tính từ đuôi い","lạnh (đồ vật)","","");
-v(12,"賑やか","にぎやか","Tính từ đuôi な","náo nhiệt","","");
-v(12,"ずっと","ずっと","Phó từ","(hơn) hẳn","","");
-v(12,"もっと","もっと","Phó từ","hơn nữa","","");
-v(13,"お寿司","おすし","Danh từ","sushi","","");
-v(13,"ステーキ","ステーキ","Danh từ","bít tết","","");
-v(13,"お腹","おなか","Danh từ","bụng","","");
-v(13,"のど","のど","Danh từ","cổ họng","","");
-v(13,"喉が渇きます","のどがかわきます","Danh từ","khát nước","","");
-v(13,"お腹がすきます","おなかがすきます","Danh từ","đói bụng","","");
-v(13,"別に","べつに","Danh từ","không có gì đặc biệt","","");
-v(13,"プール","プール","Danh từ","bể bơi","","");
-v(13,"留学","りゅうがく","Danh từ","du học","","");
-v(13,"乗ります","のります","Động từ nhóm I","lên (xe)","","");
-v(13,"降ります","おります","Động từ nhóm I","xuống (xe)","","");
-v(13,"どこか","どこか","Phó từ","đâu đó","","");
-v(14,"払います","はらいます","Động từ nhóm I","trả tiền","","");
-v(14,"洗います","あらいます","Động từ nhóm I","rửa","","");
-v(14,"入れます","いれます","Động từ nhóm II","cho vào","","");
-v(14,"出かけます","でかけます","Động từ nhóm II","ra ngoài","","");
-v(14,"コピーします","コピーします","Động từ nhóm III","photo","","");
-v(14,"説明します","せつめいします","Động từ nhóm III","giải thích","","");
-v(14,"コピー","コピー","Danh từ","bản copy","","");
-v(14,"エアコン","エアコン","Danh từ","điều hòa","","");
-v(14,"パスポート","パスポート","Danh từ","hộ chiếu","","");
-v(14,"名前","なまえ","Danh từ","tên","","");
-v(14,"もう一度","もういちど","Phó từ","một lần nữa","","");
-v(14,"あとで","あとで","Phó từ","lát nữa","","");
-v(14,"もう少し","もうすこし","Phó từ","thêm một chút","","");
-v(14,"どうしましたか","どうしましたか","Phó từ","có chuyện gì vậy","","");
-v(14,"お願いします","おねがいします","Phó từ","làm ơn","","");
-v(14,"いいですよ","いいですよ","Phó từ","được thôi","","");
-v(15,"覚えます","おぼえます","Động từ nhóm II","nhớ","","");
-v(15,"お客さん","おきゃくさん","Danh từ","khách","","");
-v(15,"電話番号","でんわばんごう","Danh từ","số điện thoại","","");
-v(15,"知りません","しりません","Phó từ","không biết","","");
-v(15,"知っています","しっています","Phó từ","biết","","");
-v(15,"住んでいます","すんでいます","Phó từ","đang sống","","");
-v(15,"持っています","もっています","Phó từ","đang có","","");
 const G=[];
 function g(l,t,mean,pat,form,note,hl,exs){G.push({l:l,t:t,mean:mean,pat:pat,form:form,note:note,hl:hl,ex:exs});}
 
@@ -1600,6 +1421,217 @@ g(15,"V て います（trạng thái, nghề nghiệp）","V て います còn
  ["大阪{おおさか}に 住{す}んで います。|Tôi sống ở Osaka.","ミラーさんを 知{し}って いますか。― いいえ、知{し}りません。|Bạn biết anh Miller không? — Không, tôi không biết.","姉{あね}は 大学{だいがく}で 研究{けんきゅう}して います。|Chị tôi nghiên cứu ở đại học."]);
 
 /* ============ TIỆN ÍCH ============ */
+
+/* ===== BÀI 16–25 ===== */
+v(16,"乗ります","のります","Động từ nhóm I","đi (tàu, xe), lên","乗 THỪA","電車{でんしゃ}に 乗{の}ります。|Tôi đi tàu điện.");
+v(16,"降ります","おります","Động từ nhóm II","xuống (tàu, xe)","降 GIÁNG","電車{でんしゃ}を 降{お}ります。|Tôi xuống tàu điện.");
+v(16,"浴びます","あびます","Động từ nhóm II","tắm (vòi sen)","浴 DỤC","シャワーを 浴{あ}びます。|Tôi tắm vòi sen.");
+v(17,"覚えます","おぼえます","Động từ nhóm II","nhớ, ghi nhớ","覚 GIÁC","単語{たんご}を 覚{おぼ}えます。|Tôi ghi nhớ từ vựng.");
+v(17,"忘れます","わすれます","Động từ nhóm II","quên","忘 VONG","宿題{しゅくだい}を 忘{わす}れました。|Tôi đã quên bài tập.");
+v(17,"払います","はらいます","Động từ nhóm I","trả (tiền)","払 PHẤT","お金{かね}を 払{はら}います。|Tôi trả tiền.");
+v(18,"洗います","あらいます","Động từ nhóm I","rửa","洗 TẨY","手{て}を 洗{あら}います。|Tôi rửa tay.");
+v(18,"弾きます","ひきます","Động từ nhóm I","chơi (đàn), gảy","弾 ĐÀN","ピアノを 弾{ひ}きます。|Tôi chơi piano.");
+v(18,"趣味","しゅみ","Danh từ","sở thích","趣 THÚ; 味 VỊ","趣味{しゅみ}は 音楽{おんがく}を 聞{き}く ことです。|Sở thích của tôi là nghe nhạc.");
+v(19,"登ります","のぼります","Động từ nhóm I","leo, trèo","登 ĐĂNG","山{やま}に 登{のぼ}ります。|Tôi leo núi.");
+v(19,"泊まります","とまります","Động từ nhóm I","ở lại, trọ","泊 BẠC","ホテルに 泊{と}まります。|Tôi ở khách sạn.");
+v(19,"掃除します","そうじします","Động từ nhóm III","dọn dẹp","掃 TẢO; 除 TRỪ","部屋{へや}を 掃除{そうじ}します。|Tôi dọn phòng.");
+v(20,"要ります","いります","Động từ nhóm I","cần","要 YẾU","ビザが 要{い}ります。|Cần có visa.");
+v(20,"調べます","しらべます","Động từ nhóm II","tìm hiểu, tra cứu","調 ĐIỀU","辞書{じしょ}で 調{しら}べます。|Tôi tra bằng từ điển.");
+v(20,"直します","なおします","Động từ nhóm I","sửa, chữa","直 TRỰC","時計{とけい}を 直{なお}します。|Tôi sửa đồng hồ.");
+v(21,"思います","おもいます","Động từ nhóm I","nghĩ","思 TƯ","あした 雨{あめ}が 降{ふ}ると 思{おも}います。|Tôi nghĩ ngày mai trời sẽ mưa.");
+v(21,"言います","いいます","Động từ nhóm I","nói","言 NGÔN","「ありがとう」と 言{い}います。|Tôi nói “Cảm ơn”.");
+v(21,"勝ちます","かちます","Động từ nhóm I","thắng","勝 THẮNG","わたしの チームが 勝{か}ちました。|Đội của tôi đã thắng.");
+v(22,"着ます","きます","Động từ nhóm II","mặc (áo, đồ)","着 TRƯỚC","着物{きもの}を 着{き}ます。|Tôi mặc kimono.");
+v(22,"履きます","はきます","Động từ nhóm I","mang, đi (giày, quần)","履 LÝ","靴{くつ}を 履{は}きます。|Tôi đi giày.");
+v(22,"生まれます","うまれます","Động từ nhóm II","được sinh ra","生 SINH","ハノイで 生{う}まれました。|Tôi sinh ra ở Hà Nội.");
+v(23,"回します","まわします","Động từ nhóm I","xoay, vặn","回 HỒI","ドアの ノブを 回{まわ}します。|Tôi vặn tay nắm cửa.");
+v(23,"引きます","ひきます","Động từ nhóm I","kéo","引 DẪN","ドアを 引{ひ}きます。|Tôi kéo cửa.");
+v(23,"渡ります","わたります","Động từ nhóm I","đi qua (cầu, đường)","渡 ĐỘ","橋{はし}を 渡{わた}ります。|Tôi đi qua cầu.");
+v(24,"くれます","くれます","Động từ nhóm II","(người khác) cho tôi","","友達{ともだち}が 本{ほん}を くれました。|Bạn đã tặng tôi cuốn sách.");
+v(24,"連れて 行きます","つれて いきます","Động từ nhóm I","dẫn đi","連 LIÊN","子供{こども}を 公園{こうえん}へ 連{つ}れて 行{い}きます。|Tôi dẫn con đến công viên.");
+v(24,"手伝います","てつだいます","Động từ nhóm I","giúp đỡ","手 THỦ; 伝 TRUYỀN","友達{ともだち}を 手伝{てつだ}います。|Tôi giúp bạn.");
+v(25,"考えます","かんがえます","Động từ nhóm II","suy nghĩ","考 KHẢO","よく 考{かんが}えます。|Tôi suy nghĩ kỹ.");
+v(25,"着きます","つきます","Động từ nhóm I","đến nơi","着 TRƯỚC","駅{えき}に 着{つ}きました。|Tôi đã đến ga.");
+v(25,"年を 取ります","としを とります","Động từ nhóm I","già đi, lớn tuổi","年 NIÊN; 取 THỦ","年{とし}を 取{と}ると、体{からだ}が 弱{よわ}く なります。|Khi già đi, cơ thể yếu dần.");
+
+g(16,"V1 て、V2 て、～／V て から","Nối các hành động theo thứ tự; V てから = sau khi làm ～.",["V1 て + V2 て + V3 ます","V1 て + から + V2"],"Hành động xảy ra trước đứng trước; thì của cả câu do động từ cuối quyết định.\nAい → ～くて; Aな／N → ～で (nối tính từ, danh từ).\n例: この 部屋は 広くて、明るいです。","• て から nhấn mạnh việc A xong rồi mới đến B.",/て、|てから/g,["朝{あさ} 起{お}きて、顔{かお}を 洗{あら}って、ご飯{はん}を 食{た}べます。|Buổi sáng tôi thức dậy, rửa mặt rồi ăn cơm.","仕事{しごと}が 終{お}わってから、友達{ともだち}に 会{あ}います。|Sau khi xong việc, tôi gặp bạn."]);
+g(17,"V ない（thể ない）＋ ないで ください／なければ なりません／なくても いいです","Thể ない dùng để cấm, ép buộc, miễn trừ.",["V ない + で ください","V ない(bỏ い) + ければ なりません","V ない(bỏ い) + くても いいです"],"Chia: I: đổi âm cuối sang hàng あ (書く→書かない, 会う→会わない); II: bỏ ます + ない (食べない); III: しない／来{こ}ない.\nV ないで ください: xin đừng làm.\nV なければ なりません: phải làm.\nV なくても いいです: không cần làm.","• 会う → 会わない (thêm わ, không phải あ).",/ないで ください|なければ なりません|なくても いいです/g,["ここで 写真{しゃしん}を 撮{と}らないで ください。|Xin đừng chụp ảnh ở đây.","あした 早{はや}く 起{お}きなければ なりません。|Ngày mai tôi phải dậy sớm.","あした 来{こ}なくても いいです。|Ngày mai không cần đến cũng được."]);
+g(18,"V る ことが できます／趣味は V る ことです／V る まえに","Khả năng; sở thích; làm A trước khi B.",["V(từ điển) + ことが できます","趣味は + V(từ điển) + ことです","V(từ điển) + まえに + V"],"Thể từ điển: I: đổi âm cuối sang hàng う (書きます→書く); II: bỏ ます + る (食べる); III: する／来る.\nN + が できます: có thể làm N.\nN の まえに: trước N.","• Động từ trước まえに luôn ở thể từ điển, dù câu chính ở quá khứ.",/ことが できます|ことです|まえに/g,["わたしは 日本語{にほんご}を 話{はな}す ことが できます。|Tôi có thể nói tiếng Nhật.","寝{ね}る まえに、歯{は}を 磨{みが}きます。|Trước khi ngủ tôi đánh răng."]);
+g(19,"V た ことが あります／V たり V たり します／～く・に なります","Kinh nghiệm; liệt kê hành động tiêu biểu; sự biến đổi.",["V た + ことが あります","V たり + V たり + します","Aい(bỏ い)+ く／Aな・N + に + なります"],"Thể た chia giống thể て: ～て→～た, ～で→～だ.\nV たり V たり: liệt kê vài hành động, thì do します quyết định.\n例: 寒く なります／元気に なります。","• V た ことが あります = đã từng làm (khác với việc đã làm hôm qua).",/たことが あります|たり|なります/g,["富士山{ふじさん}に 登{のぼ}った ことが あります。|Tôi đã từng leo núi Phú Sĩ.","日曜日{にちようび}は 掃除{そうじ}したり、買{か}い物{もの}したり します。|Chủ nhật tôi nào dọn dẹp, nào mua sắm."]);
+g(20,"Thể thường（普通形）— văn nói thân mật","Dùng với bạn bè, người thân; câu lịch sự là thể ます／です.",["V ます → V(từ điển)／V ない／V た／V なかった","Aい: 高い／高くない／高かった","N／Aな: 雨だ／雨じゃ ない／雨だった"],"食べます → 食べる (nay) / 食べない / 食べた / 食べなかった.\nCâu hỏi: bỏ か, lên giọng. 行く？ ― うん、行く。／ううん、行かない。\nです → だ (ở cuối câu).","• Bạn bè dùng thể thường; với người trên, chưa quen thì dùng です／ます.",/行く？|行かない|うん|ううん/g,["あした 一緒{いっしょ}に 行{い}く？|Ngày mai đi cùng nhé?","ううん、あした 忙{いそが}しいから 行{い}かない。|Không, mai tôi bận nên không đi."]);
+g(21,"～と 思います／～と 言います","Diễn đạt suy nghĩ, ý kiến hoặc nội dung lời nói.",["普通形 + と + 思います","普通形 + と + 言います","N／Aな(だ) + でしょう？"],"Thể thường đứng trước と (名詞・な形容詞: ～だ + と).\nかんたん: あしたは 雨が 降ると 思います。\nきのう 先生は 「あした 休みです」と 言いました。\nV ですか → ～と 思いますか: bạn có nghĩ ～ không.","• と 言います có thể trích nguyên văn bằng 「」 hoặc gián tiếp.",/と 思います|と 言います/g,["彼{かれ}は もう 帰{かえ}ったと 思{おも}います。|Tôi nghĩ anh ấy đã về rồi.","先生{せんせい}は あした 試験{しけん}が あると 言{い}いました。|Thầy nói ngày mai có bài kiểm tra."]);
+g(22,"Mệnh đề bổ nghĩa danh từ（普通形 + N）","Cả một mệnh đề ở thể thường đứng trước danh từ để mô tả nó.",["普通形 + N（これは わたしが 作った ケーキです）","N1 は ～ N2 です"],"Mệnh đề đặt TRƯỚC danh từ (khác tiếng Việt, nơi mệnh đề đặt sau).\nChủ ngữ trong mệnh đề dùng が (không dùng は): ミラーさんが 住んで いる 町.\nあれは だれが 書いた 手紙ですか。","• Rất hay gặp: 昨日 買った 本, わたしが 好きな 歌.",/作った|住んで いる|書いた|好きな/g,["これは ミラーさんが 撮{と}った 写真{しゃしん}です。|Đây là bức ảnh anh Miller chụp.","わたしが 昨日{きのう} 買{か}った 靴{くつ}は あれです。|Đôi giày tôi mua hôm qua là đôi kia."]);
+g(23,"V(thường) とき、～／V る と、～","Khi ～ thì ～; hễ ～ là ～ (kết quả tất yếu).",["V(từ điển／ない／た) + とき、～","Aい + とき／Aな + な + とき／N + の + とき","V(từ điển) + と、～"],"V る とき: lúc chưa/đang làm; V た とき: sau khi đã làm xong.\nV る と: hễ làm A thì kết quả B tự xảy ra (chỉ dẫn, quy luật).\n例: この ボタンを 押すと、お釣りが 出ます。","• Phía sau と không dùng câu ý chí, rủ rê hay nhờ vả.",/とき|ると、|すと、/g,["図書館{としょかん}へ 行{い}く とき、この 本{ほん}を 返{かえ}します。|Khi đến thư viện tôi sẽ trả cuốn sách này.","この ボタンを 押{お}すと、お釣{つ}りが 出{で}ます。|Hễ bấm nút này thì tiền thừa ra."]);
+g(24,"V て あげます／もらいます／くれます","Làm giúp (ơn huệ) cho ai/được ai làm giúp.",["V て + あげます","V て + もらいます","V て + くれます"],"V て あげます: mình làm giúp người khác.\nV て もらいます: mình được người khác làm giúp.\nV て くれます: người khác làm giúp mình.\nくれます／あげます khác hướng: người nhận có phải là mình không?","• Nói với người trên: dùng ～て さしあげます (nâng cao dần sau).",/て あげます|て もらいます|て くれます/g,["わたしは 友達{ともだち}に 荷物{にもつ}を 持{も}って あげました。|Tôi đã xách hành lý giúp bạn.","友達{ともだち}は わたしに 写真{しゃしん}を 見{み}せて くれました。|Bạn đã cho tôi xem ảnh."]);
+g(25,"～たら、～／～ても、～","Nếu / khi ～ thì ～; dù ～ cũng ～.",["V た + ら、～","Aい(bỏ い)+ かったら／N・Aな + だったら","V て + も、～"],"～たら: giả định (nếu) hoặc điều kiện thời gian (khi ... xong thì).\nもし ～たら: nếu như.\n～ても: dù, cho dù; Aい → ～くても; N／Aな → でも.\n例: 雨が 降っても、行きます。","• ～たら cuối câu có thể là ý chí, nhờ vả; ～と thì không.",/たら、|ても、|かったら|でも、/g,["お金{かね}が あったら、車{くるま}を 買{か}いたいです。|Nếu có tiền, tôi muốn mua xe.","雨{あめ}が 降{ふ}っても、行{い}きます。|Dù trời mưa tôi vẫn đi."]);
+
+
+/* ===== BÀI 16 (bổ sung) ===== */
+v(16,"乗り換えます","のりかえます","Động từ nhóm II","đổi (tàu, xe)","乗 THỪA; 換 HOÁN","新宿{しんじゅく}で 電車{でんしゃ}を 乗{の}り換{か}えます。|Tôi đổi tàu ở Shinjuku.");
+v(16,"入れます","いれます","Động từ nhóm II","cho vào, bật (điện, máy)","入 NHẬP","お金{かね}を 入{い}れます。|Tôi bỏ tiền vào.");
+v(16,"出します","だします","Động từ nhóm I","lấy ra, gửi (thư), nộp","出 XUẤT","手紙{てがみ}を 出{だ}します。|Tôi gửi thư.");
+v(16,"入ります","はいります","Động từ nhóm I","vào, vào học (đại học)","入 NHẬP","大学{だいがく}に 入{はい}ります。|Tôi vào đại học.");
+v(16,"出ます","でます","Động từ nhóm II","ra, tốt nghiệp","出 XUẤT","大学{だいがく}を 出{で}ます。|Tôi tốt nghiệp đại học.");
+v(16,"やめます","やめます","Động từ nhóm II","bỏ, nghỉ (việc)","","会社{かいしゃ}を やめます。|Tôi nghỉ việc ở công ty.");
+v(16,"押します","おします","Động từ nhóm I","ấn, nhấn","押 ÁP","ボタンを 押{お}します。|Tôi ấn nút.");
+v(16,"若い","わかい","Tính từ đuôi い","trẻ","若 NHƯỢC","ミラーさんは 若{わか}いです。|Anh Miller còn trẻ.");
+v(16,"長い","ながい","Tính từ đuôi い","dài","長 TRƯỜNG","髪{かみ}が 長{なが}いです。|Tóc dài.");
+v(16,"短い","みじかい","Tính từ đuôi い","ngắn","短 ĐOẢN","スカートが 短{みじか}いです。|Váy ngắn.");
+v(16,"明るい","あかるい","Tính từ đuôi い","sáng","明 MINH","この 部屋{へや}は 明{あか}るいです。|Căn phòng này sáng.");
+v(16,"暗い","くらい","Tính từ đuôi い","tối","暗 ÁM","外{そと}は 暗{くら}いです。|Bên ngoài tối.");
+v(16,"背が 高い","せが たかい","Cụm từ","cao (người)","背 BỐI; 高 CAO","ミラーさんは 背{せ}が 高{たか}いです。|Anh Miller cao.");
+v(16,"頭が いい","あたまが いい","Cụm từ","thông minh","頭 ĐẦU","ワンさんは 頭{あたま}が いいです。|Anh Wang thông minh.");
+v(16,"体","からだ","Danh từ","cơ thể, sức khỏe","体 THỂ","体{からだ}が 丈夫{じょうぶ}です。|Cơ thể khỏe mạnh.");
+v(16,"頭","あたま","Danh từ","đầu","頭 ĐẦU","頭{あたま}が 痛{いた}いです。|Tôi đau đầu.");
+v(16,"髪","かみ","Danh từ","tóc","髪 PHÁT","髪{かみ}を 洗{あら}います。|Tôi gội đầu.");
+v(16,"顔","かお","Danh từ","mặt","顔 NHAN","顔{かお}を 洗{あら}います。|Tôi rửa mặt.");
+v(16,"目","め","Danh từ","mắt","目 MỤC","目{め}が きれいです。|Mắt đẹp.");
+v(16,"耳","みみ","Danh từ","tai","耳 NHĨ","耳{みみ}が 痛{いた}いです。|Tôi đau tai.");
+v(16,"口","くち","Danh từ","miệng","口 KHẨU","口{くち}を 開{あ}けます。|Tôi há miệng.");
+v(16,"歯","は","Danh từ","răng","歯 XỈ","歯{は}を 磨{みが}きます。|Tôi đánh răng.");
+v(16,"お腹","おなか","Danh từ","bụng","腹 PHÚC","お腹{なか}が 痛{いた}いです。|Tôi đau bụng.");
+v(16,"足","あし","Danh từ","chân","足 TÚC","足{あし}が 長{なが}いです。|Chân dài.");
+v(16,"緑","みどり","Danh từ","màu xanh lá, cây xanh","緑 LỤC","緑{みどり}が 多{おお}い 町{まち}です。|Thành phố nhiều cây xanh.");
+v(16,"お寺","おてら","Danh từ","chùa","寺 TỰ","お寺{てら}を 見{み}ます。|Tôi xem chùa.");
+v(16,"神社","じんじゃ","Danh từ","đền thờ (Thần đạo)","神 THẦN; 社 XÃ","神社{じんじゃ}へ 行{い}きます。|Tôi đi đến đền.");
+v(16,"留学生","りゅうがくせい","Danh từ","du học sinh","留 LƯU; 学 HỌC; 生 SINH","カリナさんは 留学生{りゅうがくせい}です。|Karina là du học sinh.");
+v(16,"どうやって","どうやって","Phó từ","bằng cách nào","","駅{えき}まで どうやって 行{い}きますか。|Đi đến ga bằng cách nào?");
+v(16,"どの～","どの～","Liên thể từ","~ nào","","どの 人{ひと}ですか。|Là người nào?");
+g(16,"Aい／Aな／N nối câu（～くて、～／～で、～）","Nối các tính từ, danh từ để miêu tả nhiều đặc điểm.",["Aい(bỏ い)+ くて、～","Aな／N + で、～"],"Aい → ～くて: この 部屋は 広くて、明るいです。\nAな／N → ～で: ミラーさんは ハンサムで、親切です。\nいい → よくて.","• Các vế cùng tính chất (tốt với tốt, xấu với xấu); nếu trái nghĩa thì dùng が.",/くて、|で、/g,["この 町{まち}は きれいで、静{しず}かです。|Thành phố này sạch và yên tĩnh.","この 部屋{へや}は 狭{せま}くて、暗{くら}いです。|Căn phòng này hẹp và tối."]);
+g(16,"N1 は N2 が A（miêu tả bộ phận, đặc điểm）","N1 là chủ đề, N2 là bộ phận/đặc điểm có tính chất A.",["N1 は + N2 が + A + です"],"ミラーさんは 背が 高いです。(Anh Miller cao)\n象は 鼻が 長いです。(Voi thì mũi dài)\nN2 là bộ phận hoặc thuộc tính của N1.","• Dịch sát: \"N1 thì N2 (thế nào)\".",/は.{1,8}が/g,["カリナさんは 髪{かみ}が 長{なが}いです。|Karina tóc dài.","ワンさんは 頭{あたま}が いいです。|Anh Wang thông minh."]);
+g(16,"どうやって／どの N","Hỏi cách thức; hỏi chọn trong số nhiều.",["どうやって + V","どの + N"],"駅まで どうやって 行きますか。― バスで 行きます。\nどの 人ですか。― あの 背が 高い 人です。","• どれ ≠ どの: どの cần danh từ theo sau.",/どうやって|どの/g,["大学{だいがく}まで どうやって 行{い}きますか。|Đi đến trường đại học bằng cách nào?","どの 傘{かさ}が あなたのですか。|Cái ô nào là của bạn?"]);
+
+/* ===== BÀI 17 (bổ sung) ===== */
+v(17,"無くします","なくします","Động từ nhóm I","làm mất","無 VÔ","財布{さいふ}を 無{な}くしました。|Tôi làm mất ví.");
+v(17,"脱ぎます","ぬぎます","Động từ nhóm I","cởi (áo, giày)","脱 THOÁT","靴{くつ}を 脱{ぬ}ぎます。|Tôi cởi giày.");
+v(17,"持って 行きます","もって いきます","Động từ nhóm I","mang đi","持 TRÌ; 行 HÀNH","傘{かさ}を 持{も}って 行{い}きます。|Tôi mang ô theo.");
+v(17,"持って 来ます","もって きます","Động từ nhóm III","mang đến","持 TRÌ; 来 LAI","お弁当{べんとう}を 持{も}って 来{き}ます。|Tôi mang cơm hộp đến.");
+v(17,"心配します","しんぱいします","Động từ nhóm III","lo lắng","心 TÂM; 配 PHỐI","母{はは}が 心配{しんぱい}します。|Mẹ lo lắng.");
+v(17,"残業します","ざんぎょうします","Động từ nhóm III","làm thêm giờ","残 TÀN; 業 NGHIỆP","毎日{まいにち} 残業{ざんぎょう}します。|Ngày nào tôi cũng làm thêm giờ.");
+v(17,"出張します","しゅっちょうします","Động từ nhóm III","đi công tác","出 XUẤT; 張 TRƯƠNG","来週{らいしゅう} 出張{しゅっちょう}します。|Tuần sau tôi đi công tác.");
+v(17,"薬を 飲みます","くすりを のみます","Cụm từ","uống thuốc","薬 DƯỢC; 飲 ẨM","薬{くすり}を 飲{の}みます。|Tôi uống thuốc.");
+v(17,"お風呂に 入ります","おふろに はいります","Cụm từ","tắm bồn","風 PHONG; 呂 LỮ","お風呂{ふろ}に 入{はい}ります。|Tôi tắm bồn.");
+v(17,"大切","たいせつ","Tính từ đuôi な","quan trọng, quý","大 ĐẠI; 切 THIẾT","健康{けんこう}は 大切{たいせつ}です。|Sức khỏe rất quan trọng.");
+v(17,"大丈夫","だいじょうぶ","Tính từ đuôi な","không sao, ổn","大 ĐẠI; 丈 TRƯỢNG; 夫 PHU","大丈夫{だいじょうぶ}ですか。|Bạn có sao không?");
+v(17,"危ない","あぶない","Tính từ đuôi い","nguy hiểm","危 NGUY","この 道{みち}は 危{あぶ}ないです。|Con đường này nguy hiểm.");
+v(17,"禁煙","きんえん","Danh từ","cấm hút thuốc","禁 CẤM; 煙 YÊN","ここは 禁煙{きんえん}です。|Ở đây cấm hút thuốc.");
+v(17,"健康保険証","けんこうほけんしょう","Danh từ","thẻ bảo hiểm y tế","健 KIỆN; 康 KHANG; 保 BẢO; 険 HIỂM; 証 CHỨNG","健康保険証{けんこうほけんしょう}を 持{も}って 来{き}て ください。|Hãy mang thẻ bảo hiểm y tế đến.");
+v(17,"熱","ねつ","Danh từ","sốt, nhiệt","熱 NHIỆT","熱{ねつ}が あります。|Tôi bị sốt.");
+v(17,"病気","びょうき","Danh từ","bệnh","病 BỆNH; 気 KHÍ","病気{びょうき}に なりました。|Tôi bị ốm.");
+v(17,"薬","くすり","Danh từ","thuốc","薬 DƯỢC","薬{くすり}を もらいます。|Tôi nhận thuốc.");
+v(17,"お風呂","おふろ","Danh từ","bồn tắm, việc tắm","風 PHONG; 呂 LỮ","毎晩{まいばん} お風呂{ふろ}に 入{はい}ります。|Mỗi tối tôi tắm bồn.");
+v(17,"上着","うわぎ","Danh từ","áo khoác","上 THƯỢNG; 着 TRƯỚC","上着{うわぎ}を 脱{ぬ}ぎます。|Tôi cởi áo khoác.");
+v(17,"風邪","かぜ","Danh từ","cảm cúm","風 PHONG; 邪 TÀ","風邪{かぜ}を ひきました。|Tôi bị cảm.");
+v(17,"のど","のど","Danh từ","họng, cổ họng","","のどが 痛{いた}いです。|Tôi đau họng.");
+v(17,"今日中に","きょうじゅうに","Phó từ","trong hôm nay","今 KIM; 日 NHẬT; 中 TRUNG","今日中{きょうじゅう}に 出{だ}して ください。|Hãy nộp trong hôm nay.");
+v(17,"～までに","～までに","Trợ từ","trước (hạn chót)","","五時{ごじ}までに 帰{かえ}ります。|Tôi về trước năm giờ.");
+v(17,"ですから","ですから","Liên từ","vì vậy, cho nên","","病気{びょうき}です。ですから、休{やす}みます。|Tôi bị ốm nên nghỉ.");
+v(17,"お大事に","おだいじに","Cụm từ","chúc mau khỏe","大 ĐẠI; 事 SỰ","どうぞ お大事{だいじ}に。|Chúc bạn mau khỏe.");
+g(17,"N は V ない／ます（chủ đề hóa tân ngữ）","Đưa tân ngữ lên làm chủ đề: を → は.",["N + は + V"],"お酒を 飲みます → お酒は 飲みません (rượu thì không uống).\nここに 荷物を 置きます → 荷物は ここに 置いて ください.","• Dùng để đối chiếu hoặc nhấn mạnh danh từ.",/は 飲み|は ここ/g,["たばこは 吸{す}いません。|Thuốc lá thì tôi không hút.","この 本{ほん}は 図書館{としょかん}で 借{か}りました。|Cuốn sách này tôi mượn ở thư viện."]);
+g(17,"N(thời gian) までに V（trước thời hạn）","Hạn chót mà hành động phải hoàn thành.",["N(thời gian) + までに + V"],"会議は 五時までに 終わります。\nレポートを あしたまでに 出して ください。","• までに = hạn chót; まで = kéo dài liên tục đến lúc đó.",/までに/g,["金曜日{きんようび}までに 本{ほん}を 返{かえ}して ください。|Hãy trả sách trước thứ sáu.","十時{じゅうじ}までに 寝{ね}なければ なりません。|Tôi phải đi ngủ trước mười giờ."]);
+
+/* ===== BÀI 18 (bổ sung) ===== */
+v(18,"できます","できます","Động từ nhóm II","có thể, làm được","","日本語{にほんご}が できます。|Tôi biết tiếng Nhật.");
+v(18,"歌います","うたいます","Động từ nhóm I","hát","歌 CA","日本{にほん}の 歌{うた}を 歌{うた}います。|Tôi hát bài hát Nhật.");
+v(18,"集めます","あつめます","Động từ nhóm II","sưu tầm, thu thập","集 TẬP","切手{きって}を 集{あつ}めます。|Tôi sưu tầm tem.");
+v(18,"捨てます","すてます","Động từ nhóm II","vứt","捨 XẢ","ごみを 捨{す}てます。|Tôi vứt rác.");
+v(18,"換えます","かえます","Động từ nhóm II","đổi (tiền)","換 HOÁN","円{えん}を ドンに 換{か}えます。|Tôi đổi yên sang đồng.");
+v(18,"運転します","うんてんします","Động từ nhóm III","lái xe","運 VẬN; 転 CHUYỂN","車{くるま}を 運転{うんてん}します。|Tôi lái xe.");
+v(18,"予約します","よやくします","Động từ nhóm III","đặt trước","予 DỰ; 約 ƯỚC","ホテルを 予約{よやく}します。|Tôi đặt khách sạn.");
+v(18,"見学します","けんがくします","Động từ nhóm III","tham quan học tập","見 KIẾN; 学 HỌC","工場{こうじょう}を 見学{けんがく}します。|Tôi tham quan nhà máy.");
+v(18,"国際～","こくさい～","Tiền tố","quốc tế ~","国 QUỐC; 際 TẾ","国際{こくさい}電話{でんわ}を かけます。|Tôi gọi điện quốc tế.");
+v(18,"現金","げんきん","Danh từ","tiền mặt","現 HIỆN; 金 KIM","現金{げんきん}で 払{はら}います。|Tôi trả bằng tiền mặt.");
+v(18,"日記","にっき","Danh từ","nhật ký","日 NHẬT; 記 KÝ","毎日{まいにち} 日記{にっき}を 書{か}きます。|Mỗi ngày tôi viết nhật ký.");
+v(18,"お祈り","おいのり","Danh từ","cầu nguyện","祈 KỲ","毎朝{まいあさ} お祈{いの}りを します。|Mỗi sáng tôi cầu nguyện.");
+v(18,"課長","かちょう","Danh từ","trưởng phòng","課 KHÓA; 長 TRƯỜNG","課長{かちょう}は 忙{いそが}しいです。|Trưởng phòng bận.");
+v(18,"部長","ぶちょう","Danh từ","trưởng ban, giám đốc bộ phận","部 BỘ; 長 TRƯỜNG","部長{ぶちょう}に 会{あ}います。|Tôi gặp trưởng ban.");
+v(18,"社長","しゃちょう","Danh từ","giám đốc công ty","社 XÃ; 長 TRƯỜNG","社長{しゃちょう}は 出張{しゅっちょう}です。|Giám đốc đi công tác.");
+v(18,"動物","どうぶつ","Danh từ","động vật","動 ĐỘNG; 物 VẬT","動物{どうぶつ}が 好{す}きです。|Tôi thích động vật.");
+v(18,"馬","うま","Danh từ","ngựa","馬 MÃ","馬{うま}に 乗{の}る ことが できます。|Tôi biết cưỡi ngựa.");
+v(18,"なかなか","なかなか","Phó từ","mãi mà (không), khá là","","なかなか 上手{じょうず}に なりません。|Mãi mà không giỏi lên.");
+v(18,"ぜひ","ぜひ","Phó từ","nhất định","","ぜひ 遊{あそ}びに 来{き}て ください。|Nhất định hãy đến chơi.");
+v(18,"へえ","へえ","Cụm từ","ồ, thế à (ngạc nhiên)","","へえ、すごいですね。|Ồ, giỏi quá nhỉ.");
+g(18,"N が できます（có khả năng làm N）","Danh từ chỉ hành động/kỹ năng đi với できます.",["N + が + できます","N + が + できません"],"日本語が できます: biết tiếng Nhật.\n運転が できます: lái xe được.\nN phải là danh từ chỉ hành động hoặc ngôn ngữ, kỹ năng.","• V る ことが できます dùng với động từ; N が できます dùng với danh từ.",/が できます|が できません/g,["ミラーさんは 日本語{にほんご}が できます。|Anh Miller biết tiếng Nhật.","わたしは ピアノが できません。|Tôi không biết chơi piano."]);
+
+
+/* ===== BÀI 19 (bổ sung) ===== */
+v(19,"洗濯します","せんたくします","Động từ nhóm III","giặt quần áo","洗 TẨY; 濯 TRẠC","毎日{まいにち} 洗濯{せんたく}します。|Ngày nào tôi cũng giặt đồ.");
+v(19,"練習します","れんしゅうします","Động từ nhóm III","luyện tập","練 LUYỆN; 習 TẬP","毎晩{まいばん} 日本語{にほんご}を 練習{れんしゅう}します。|Mỗi tối tôi luyện tiếng Nhật.");
+v(19,"なります","なります","Động từ nhóm I","trở thành, trở nên","","あした 暑{あつ}く なります。|Ngày mai trời sẽ nóng lên.");
+v(19,"眠い","ねむい","Tính từ đuôi い","buồn ngủ","眠 MIÊN","昼{ひる}ごはんの あとは 眠{ねむ}いです。|Sau bữa trưa tôi buồn ngủ.");
+v(19,"強い","つよい","Tính từ đuôi い","mạnh","強 CƯỜNG","風{かぜ}が 強{つよ}いです。|Gió mạnh.");
+v(19,"弱い","よわい","Tính từ đuôi い","yếu","弱 NHƯỢC","体{からだ}が 弱{よわ}いです。|Cơ thể yếu.");
+v(19,"調子","ちょうし","Danh từ","tình trạng, trạng thái","調 ĐIỀU; 子 TỬ","体{からだ}の 調子{ちょうし}が いいです。|Sức khỏe của tôi tốt.");
+v(19,"ゴルフ","ゴルフ","Danh từ","đánh gôn","","日曜日{にちようび}に ゴルフを します。|Chủ nhật tôi chơi gôn.");
+v(19,"相撲","すもう","Danh từ","sumo","相 TƯƠNG; 撲 PHÁC","相撲{すもう}を 見{み}た ことが あります。|Tôi đã từng xem sumo.");
+v(19,"歌舞伎","かぶき","Danh từ","kịch Kabuki","歌 CA; 舞 VŨ; 伎 KỸ","歌舞伎{かぶき}は おもしろいです。|Kabuki rất thú vị.");
+v(19,"お茶","おちゃ","Danh từ","trà đạo, trà","茶 TRÀ","お茶{ちゃ}を 習{なら}って います。|Tôi đang học trà đạo.");
+v(19,"日","ひ","Danh từ","ngày","日 NHẬT","楽{たの}しい 日{ひ}でした。|Đó là một ngày vui.");
+v(19,"一度","いちど","Phó từ","một lần","一 NHẤT; 度 ĐỘ","一度{いちど} 行{い}った ことが あります。|Tôi đã đi một lần.");
+v(19,"一度も","いちども","Phó từ","chưa lần nào","一 NHẤT; 度 ĐỘ","一度{いちど}も 食{た}べた ことが ありません。|Tôi chưa ăn lần nào.");
+v(19,"だんだん","だんだん","Phó từ","dần dần","","だんだん 寒{さむ}く なります。|Trời dần lạnh đi.");
+v(19,"もうすぐ","もうすぐ","Phó từ","sắp","","もうすぐ 春{はる}に なります。|Sắp đến mùa xuân rồi.");
+v(19,"おかげさまで","おかげさまで","Cụm từ","nhờ trời, nhờ ơn","","おかげさまで 元気{げんき}です。|Nhờ trời tôi khỏe.");
+v(19,"乾杯","かんぱい","Danh từ","cạn ly","乾 CAN; 杯 BÔI","みんなで 乾杯{かんぱい}しましょう。|Mọi người cùng cạn ly nào.");
+v(19,"実は","じつは","Phó từ","thật ra","実 THỰC","実{じつ}は 疲{つか}れて います。|Thật ra tôi đang mệt.");
+v(19,"ダイエット","ダイエット","Danh từ","ăn kiêng","","あしたから ダイエットを します。|Từ mai tôi ăn kiêng.");
+v(19,"無理","むり","Tính từ đuôi な","quá sức, vô lý","無 VÔ; 理 LÝ","無理{むり}を しないで ください。|Đừng làm quá sức.");
+v(19,"体に いい","からだに いい","Cụm từ","tốt cho sức khỏe","体 THỂ","野菜{やさい}は 体{からだ}に いいです。|Rau tốt cho sức khỏe.");
+v(19,"正月","しょうがつ","Danh từ","Tết (Nhật), tháng Giêng","正 CHÍNH; 月 NGUYỆT","お正月{しょうがつ}は 家族{かぞく}と 過{す}ごします。|Tết tôi ở với gia đình.");
+g(19,"もうすぐ／だんだん + なります（sự thay đổi）","Diễn tả sự thay đổi dần theo thời gian.",["だんだん + A く／N に + なります","もうすぐ + N に + なります"],"だんだん 暖かく なります (dần dần ấm lên).\nもうすぐ 春に なります (sắp sang xuân).\nなります chỉ biến đổi trạng thái, không dùng cho hành động có chủ đích.","• Aい → ～く / Aな, N → ～に.",/だんだん|もうすぐ/g,["だんだん 日本語{にほんご}が 上手{じょうず}に なりました。|Tiếng Nhật của tôi dần giỏi lên.","もうすぐ 二十歳{はたち}に なります。|Tôi sắp tròn hai mươi tuổi."]);
+g(19,"一度も V た ことが ありません","Chưa từng làm bao giờ (nhấn mạnh).",["一度も + V た + ことが ありません","V た ことが あります／ありません"],"一度も = một lần cũng không (đi với phủ định).\n富士山に 登った ことが ありません → 一度も 登った ことが ありません (chưa leo lần nào).","• Câu hỏi: V た ことが ありますか → はい、あります／いいえ、一度も ありません.",/一度も|ことが ありません/g,["すしを 食{た}べた ことが ありますか。|Bạn đã từng ăn sushi chưa?","いいえ、一度{いちど}も 食{た}べた ことが ありません。|Chưa, tôi chưa ăn lần nào."]);
+
+/* ===== BÀI 20 (bổ sung) ===== */
+v(20,"修理します","しゅうりします","Động từ nhóm III","sửa chữa","修 TU; 理 LÝ","パソコンを 修理{しゅうり}します。|Tôi sửa máy tính.");
+v(20,"僕","ぼく","Đại từ","tôi (nam, thân mật)","僕 BỘC","僕{ぼく}は 学生{がくせい}だ。|Tớ là sinh viên.");
+v(20,"君","きみ","Đại từ","cậu, bạn (thân mật)","君 QUÂN","君{きみ}は どこへ 行{い}く？|Cậu đi đâu?");
+v(20,"～君","～くん","Hậu tố","~ (gọi nam, thân mật)","君 QUÂN","山田{やまだ}君{くん}、おはよう。|Chào cậu Yamada.");
+v(20,"うん","うん","Cụm từ","ừ, vâng (thân mật)","","うん、行{い}く。|Ừ, đi.");
+v(20,"ううん","ううん","Cụm từ","không (thân mật)","","ううん、行{い}かない。|Không, tớ không đi.");
+v(20,"サラリーマン","サラリーマン","Danh từ","nhân viên công ty","","父{ちち}は サラリーマンだ。|Bố tôi là nhân viên công ty.");
+v(20,"ことば","ことば","Danh từ","từ, ngôn ngữ","","日本{にほん}の ことばは むずかしい。|Tiếng Nhật khó.");
+v(20,"物価","ぶっか","Danh từ","vật giá","物 VẬT; 価 GIÁ","日本{にほん}は 物価{ぶっか}が 高{たか}い。|Vật giá ở Nhật cao.");
+v(20,"着物","きもの","Danh từ","kimono, quần áo","着 TRƯỚC; 物 VẬT","着物{きもの}を 着{き}て みたい。|Tôi muốn thử mặc kimono.");
+v(20,"ビザ","ビザ","Danh từ","visa","","ビザが 要{い}る。|Cần có visa.");
+v(20,"初め","はじめ","Danh từ","lúc đầu, đầu tiên","初 SƠ","初{はじ}めは 難{むずか}しかった。|Lúc đầu thì khó.");
+v(20,"終わり","おわり","Danh từ","kết thúc, cuối","終 CHUNG","月{つき}の 終{お}わりに 帰{かえ}る。|Cuối tháng tôi về.");
+v(20,"こっち","こっち","Danh từ","phía này (thân mật)","","こっちへ 来{こ}いよ。|Lại đây đi.");
+v(20,"そっち","そっち","Danh từ","phía đó (thân mật)","","そっちは どう？|Bên đó thế nào?");
+v(20,"あっち","あっち","Danh từ","phía kia (thân mật)","","あっちに ある。|Ở phía kia.");
+v(20,"どっち","どっち","Danh từ","phía nào, cái nào (thân mật)","","どっちが いい？|Cái nào tốt hơn?");
+v(20,"この間","このあいだ","Danh từ","hôm nọ, gần đây","間 GIAN","この間{あいだ} 会{あ}った。|Hôm nọ tôi đã gặp.");
+v(20,"みんなで","みんなで","Cụm từ","cùng mọi người","","みんなで 行{い}く。|Mọi người cùng đi.");
+v(20,"～けど","～けど","Liên từ","nhưng (thân mật của が)","","行{い}きたいけど、時間{じかん}が ない。|Muốn đi nhưng không có thời gian.");
+g(20,"Lược trợ từ trong văn nói（を・は・が・へ・に）","Trong văn nói thân mật hay lược を, は, が, へ.",["N(を) V","N(は) ～","N(が) ある／ない","場所(へ・に) 行く"],"ご飯(を) 食べる？ — うん、食べる。\nあした(は) 暇？\n時間(が) ない。\nも, で, から, まで, と thường không lược.","• Chỉ lược khi nghĩa vẫn rõ; viết trang trọng thì giữ nguyên.",/ご飯 食べる|食べる？/g,["ご飯{はん} 食{た}べた？|Cậu ăn cơm chưa?","あした 暇{ひま}？|Ngày mai cậu rảnh không?"]);
+g(20,"～けど／～だろう／～でしょう（văn nói）","Thể thường kết hợp liên từ và phỏng đoán thân mật.",["普通形 + けど","普通形 + だろう／でしょう？"],"行きたいけど、お金が ない。 (muốn đi nhưng không có tiền).\nいい 天気だね。\nあしたは 雨だろう？ ( chắc mai mưa nhỉ?)\nね, よ, よね là trợ từ cuối câu thường gặp.","• けど = が (nhưng), thân mật hơn.",/けど|だろう/g,["勉強{べんきょう}したけど、まだ わからない。|Tớ đã học rồi nhưng vẫn chưa hiểu.","あの 店{みせ}、高{たか}いだろう？|Quán đó đắt nhỉ?"]);
+
+/* ===== BÀI 21 (bổ sung) ===== */
+v(21,"負けます","まけます","Động từ nhóm II","thua","負 PHỤ","試合{しあい}に 負{ま}けました。|Chúng tôi thua trận.");
+v(21,"役に 立ちます","やくに たちます","Động từ nhóm I","có ích","役 DỊCH; 立 LẬP","この 辞書{じしょ}は 役{やく}に 立{た}ちます。|Cuốn từ điển này có ích.");
+v(21,"動きます","うごきます","Động từ nhóm I","chuyển động, chạy","動 ĐỘNG","機械{きかい}が 動{うご}きます。|Máy móc chạy.");
+v(21,"気を つけます","きを つけます","Động từ nhóm II","cẩn thận, chú ý","気 KHÍ","車{くるま}に 気{き}を つけます。|Tôi cẩn thận với xe.");
+v(21,"留学します","りゅうがくします","Động từ nhóm III","du học","留 LƯU; 学 HỌC","日本{にほん}へ 留学{りゅうがく}します。|Tôi du học Nhật.");
+v(21,"むだ","むだ","Tính từ đuôi な","lãng phí, vô ích","","むだな 時間{じかん}です。|Là thời gian lãng phí.");
+v(21,"不便","ふべん","Tính từ đuôi な","bất tiện","不 BẤT; 便 TIỆN","この 町{まち}は 不便{ふべん}です。|Thị trấn này bất tiện.");
+v(21,"同じ","おなじ","Tính từ đuôi な","giống nhau, như nhau","同 ĐỒNG","同{おな}じ 意見{いけん}です。|Cùng một ý kiến.");
+v(21,"すごい","すごい","Tính từ đuôi い","giỏi quá, kinh khủng","","すごい 人{ひと}ですね。|Người đó giỏi thật.");
+v(21,"首相","しゅしょう","Danh từ","thủ tướng","首 THỦ; 相 TƯƠNG","首相{しゅしょう}が 話{はな}します。|Thủ tướng phát biểu.");
+v(21,"大統領","だいとうりょう","Danh từ","tổng thống","大 ĐẠI; 統 THỐNG; 領 LĨNH","大統領{だいとうりょう}が 来{き}ます。|Tổng thống sẽ đến.");
+v(21,"政治","せいじ","Danh từ","chính trị","政 CHÍNH; 治 TRỊ","政治{せいじ}に 興味{きょうみ}が あります。|Tôi quan tâm đến chính trị.");
+v(21,"試合","しあい","Danh từ","trận đấu","試 THI; 合 HỢP","あした 試合{しあい}が あります。|Ngày mai có trận đấu.");
+v(21,"アルバイト","アルバイト","Danh từ","việc làm thêm","","アルバイトを して います。|Tôi đang làm thêm.");
+v(21,"意見","いけん","Danh từ","ý kiến","意 Ý; 見 KIẾN","意見{いけん}を 言{い}います。|Tôi nêu ý kiến.");
+v(21,"話","はなし","Danh từ","câu chuyện, cuộc nói chuyện","話 THOẠI","おもしろい 話{はなし}です。|Câu chuyện thú vị.");
+v(21,"交通","こうつう","Danh từ","giao thông","交 GIAO; 通 THÔNG","交通{こうつう}が 便利{べんり}です。|Giao thông thuận tiện.");
+v(21,"最近","さいきん","Danh từ","gần đây","最 TỐI; 近 CẬN","最近{さいきん} 忙{いそが}しいです。|Gần đây tôi bận.");
+v(21,"たぶん","たぶん","Phó từ","có lẽ","","たぶん 来{こ}ないと 思{おも}います。|Tôi nghĩ có lẽ anh ấy không đến.");
+v(21,"きっと","きっと","Phó từ","chắc chắn","","きっと 勝{か}つと 思{おも}います。|Tôi chắc chắn sẽ thắng.");
+v(21,"本当に","ほんとうに","Phó từ","thật sự","本 BẢN; 当 ĐƯƠNG","本当{ほんとう}に そう 思{おも}います。|Tôi thật sự nghĩ vậy.");
+v(21,"そんなに","そんなに","Phó từ","đến mức vậy","","そんなに 高{たか}くないと 思{おも}います。|Tôi nghĩ không đắt đến thế.");
+v(21,"～に ついて","～に ついて","Cụm từ","về ~","","日本{にほん}に ついて 話{はな}します。|Tôi nói về Nhật Bản.");
+g(21,"～でしょう？（xác nhận, mong đồng ý）","Hỏi để người nghe đồng ý với điều mình nghĩ.",["普通形 + でしょう？","N／Aな(だ) + でしょう？"],"あした 雨が 降るでしょう？ (Ngày mai chắc mưa nhỉ?)\n試験は 難しかったでしょう？\nLên giọng: xác nhận; xuống giọng: phỏng đoán.\nTrả lời: ええ、そうですね。／いいえ、そう 思いません。","• ～と 思います thể hiện ý kiến của mình; ～でしょう tìm sự đồng ý.",/でしょう/g,["この 映画{えいが}は おもしろいでしょう？|Phim này hay nhỉ?","ええ、そう 思{おも}います。|Vâng, tôi cũng nghĩ vậy."]);
+g(21,"N に ついて ／ N でも V","Chủ đề của lời nói; ví dụ gợi ý.",["N + に ついて + 話します・考えます・調べます","N + でも + V ませんか"],"日本の 文化に ついて 話します.\nコーヒーでも 飲みませんか (uống cà phê hay gì đó nhé?).\nでも nhẹ nhàng, không ép buộc.","• に ついて = về chủ đề N; でも chọn ví dụ tiêu biểu.",/について|でも/g,["政治{せいじ}に ついて どう 思{おも}いますか。|Bạn nghĩ gì về chính trị?","お茶{ちゃ}でも 飲{の}みませんか。|Mình uống trà nhé?"]);
+
 const $=function(s){return document.querySelector(s)};
 const esc=function(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")};
 const KANJI=/[\u4e00-\u9fff\u3005]/;
@@ -1680,7 +1712,9 @@ function items(ignoreHide){
 
 /* ============ KHỐI HIỂN THỊ ============ */
 function wordBlock(d){
-  return esc(d.k);
+  if(KANJI.test(d.k)&&d.k.indexOf("／")<0&&d.r!==d.k)
+    return "<ruby>"+esc(d.k)+"<rt>"+esc(d.r)+"</rt></ruby>";
+  return esc(d.k)+(d.r!==d.k?'<div class="rd">'+esc(d.r)+'</div>':'');
 }
 function hvTiles(hv,small){
   if(!hv.length)return"";
@@ -1971,7 +2005,7 @@ const cfg={n:20,unk:false,auto:false};
 let Q=null;
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const pool=()=>ALL.filter(c=>(st.deck==="all"||c.type===st.deck)&&c.ls.some(l=>st.les[l])&&(!cfg.unk||!known[c.id]));
-const jw=d=>'<span class="jw">'+esc(d.k)+''+'</span>';
+const jw=d=>'<span class="jw">'+esc(d.k)+(d.r!==d.k?'<small>'+esc(d.r)+'</small>':'')+'</span>';
 const base=m=>m.split(/[,;(（]/)[0].trim().toLowerCase();
 /* mỗi loại thẻ có 2 hướng hỏi: [0] nhận biết, [1] nhớ lại */
 const DEF={
@@ -2005,7 +2039,7 @@ function info(c){
   if(c.type==="g")return '<b>'+esc(d.t)+'</b> — '+esc(d.mean)+(d.ex&&d.ex[0]?exH(d.ex[0]):"");
   return '<b>'+esc(d.k)+'</b> = '+esc(d.h)+d.w.slice(0,3).map(w=>'<div class="e"><span class="jp">'+esc(w.k)+' ('+esc(w.r)+')</span><span class="vi">'+esc(w.m)+'</span></div>').join("");
 }
-const lab=c=>{const d=c.d;return c.type==="v"?esc(d.k)+" — "+esc(d.m):c.type==="g"?esc(d.t)+" — "+esc(d.mean):esc(d.k)+" — "+esc(d.h)};
+const lab=c=>{const d=c.d;return c.type==="v"?esc(d.k)+(d.r!==d.k?" ("+esc(d.r)+")":"")+" — "+esc(d.m):c.type==="g"?esc(d.t)+" — "+esc(d.mean):esc(d.k)+" — "+esc(d.h)};
 
 function showStart(){
   Q=null;const n=pool().length,m=cfg.n==="all"?n:Math.min(cfg.n,n);
@@ -2090,85 +2124,151 @@ document.addEventListener("keydown",e=>{
 },true);
 })();
 </script>
-
-<button type="button" id="ntbtn">📝 Ghi chú</button>
-<div id="ntpanel" hidden>
-  <h3>📝 Ghi chú buổi học</h3>
-  <div class="r"><select id="ntles"></select><input type="date" id="ntdate"></div>
-  <textarea id="ntxt" placeholder="Ghi chú buổi học: điểm ngữ pháp khó, từ hay quên, bài tập..."></textarea>
-  <div class="r" style="margin-top:8px"><button class="pri" id="ntsave">Lưu</button><button id="ntexp">Tải .txt</button><button id="ntbig">⤢ Phóng to</button><button id="ntclose">Ẩn</button></div>
-  <p class="rhint">Phím tắt: <kbd>N</kbd> bật/tắt · <kbd>Esc</kbd> ẩn · <kbd>Ctrl</kbd>+<kbd>Enter</kbd> lưu</p>
-  <div id="ntlist"></div>
-</div>
-<script>document.querySelector(".hero").appendChild(document.getElementById("views"))
-const READ={"1": ["私{わたし}は マイク・ミラーです。アメリカ人{じん}です。会社員{かいしゃいん}です。\nあの 人{ひと}は サントスさんです。ブラジル人{じん}です。先生{せんせい}じゃ ありません。エンジニアです。", "Tôi là Mike Miller. Tôi là người Mỹ, nhân viên công ty.\nNgười kia là anh Santos, người Brazil. Anh ấy không phải giáo viên mà là kỹ sư."], "2": ["これは 私{わたし}の 辞書{じしょ}です。それは 日本語{にほんご}の 本{ほん}ですか。\nいいえ、英語{えいご}の 本です。あれは だれの かばんですか。ミラーさんのです。", "Đây là từ điển của tôi. Đó là sách tiếng Nhật à? Không, là sách tiếng Anh.\nCái kia là cặp của ai? Của anh Miller."], "3": ["ここは デパートです。食堂{しょくどう}は 八階{はっかい}です。電話{でんわ}は あそこです。\nこの くつは イタリアのです。いくらですか。三万円{さんまんえん}です。", "Đây là cửa hàng bách hóa. Nhà ăn ở tầng 8. Điện thoại ở đằng kia.\nĐôi giày này của Ý. Bao nhiêu tiền? 30.000 yên."], "4": ["私{わたし}は 毎朝{まいあさ} 六時{ろくじ}に 起{お}きます。九時{くじ}から 五時{ごじ}まで 働{はたら}きます。\n夜{よる}、テレビを 見{み}ます。十一時{じゅういちじ}に 寝{ね}ます。きのうは 働きませんでした。", "Mỗi sáng tôi dậy lúc 6 giờ. Tôi làm việc từ 9 giờ đến 5 giờ.\nBuổi tối tôi xem tivi, 11 giờ đi ngủ. Hôm qua tôi đã không làm việc."], "5": ["私は 十二月{じゅうにがつ}に 日本{にほん}へ 来{き}ました。飛行機{ひこうき}で 来ました。\n来週{らいしゅう}の 日曜日{にちようび}、友達{ともだち}と 大阪{おおさか}へ 行{い}きます。電車{でんしゃ}で 行きます。", "Tôi đã đến Nhật vào tháng 12, đi bằng máy bay.\nChủ nhật tuần sau tôi sẽ đi Osaka cùng bạn, đi bằng tàu điện."], "6": ["きょうは 日曜日{にちようび}です。朝{あさ}、公園{こうえん}で 友達{ともだち}と テニスを します。\nそれから 喫茶店{きっさてん}で コーヒーを 飲{の}みます。午後{ごご}、映画{えいが}を 見{み}ませんか。いっしょに 行{い}きましょう。", "Hôm nay là Chủ nhật. Buổi sáng tôi chơi tennis với bạn ở công viên.\nSau đó uống cà phê ở quán. Buổi chiều đi xem phim không? Cùng đi nhé."], "7": ["誕生日{たんじょうび}に 友達{ともだち}に 時計{とけい}を もらいました。\n私{わたし}は 母{はは}に 花{はな}を あげました。もう 日本語{にほんご}の 手紙{てがみ}を 書{か}きましたか。いいえ、まだです。", "Vào sinh nhật, tôi nhận được đồng hồ từ bạn.\nTôi tặng hoa cho mẹ. Bạn đã viết thư bằng tiếng Nhật chưa? Chưa, vẫn chưa."], "8": ["京都{きょうと}は 静{しず}かで きれいな 町{まち}です。人{ひと}は 親切{しんせつ}です。\n食{た}べ物{もの}は おいしいですが、ちょっと 高{たか}いです。あまり 大{おお}きい 町じゃ ありません。", "Kyoto là thành phố yên tĩnh và đẹp. Người dân thân thiện.\nĐồ ăn ngon nhưng hơi đắt. Không phải thành phố quá lớn."], "9": ["私{わたし}は 音楽{おんがく}が 好{す}きです。歌{うた}も 好きですが、上手{じょうず}じゃ ありません。\nあしたは 時間{じかん}が ありませんから、パーティーへ 行{い}きません。友達{ともだち}と 約束{やくそく}が ありますから。", "Tôi thích âm nhạc. Cũng thích hát nhưng hát không giỏi.\nNgày mai không có thời gian nên tôi không đi tiệc, vì có hẹn với bạn."], "10": ["私{わたし}の 部屋{へや}に つくえと いすが あります。つくえの 上{うえ}に パソコンが あります。\nいすの 下{した}に 猫{ねこ}が います。うちの 近{ちか}くに 公園{こうえん}が あります。", "Trong phòng tôi có bàn và ghế. Trên bàn có máy tính.\nDưới ghế có con mèo. Gần nhà có công viên."], "11": ["私{わたし}は 五人{ごにん}家族{かぞく}です。兄{あに}が 一人{ひとり}、妹{いもうと}が 一人 います。\nうちから 会社{かいしゃ}まで 電車{でんしゃ}で 三十分{さんじゅっぷん} かかります。一週間{いっしゅうかん}に 二回{にかい} テニスを します。", "Gia đình tôi có 5 người, 1 anh trai và 1 em gái.\nTừ nhà đến công ty đi tàu mất 30 phút. Một tuần tôi chơi tennis 2 lần."], "12": ["きのうは 雨{あめ}でした。寒{さむ}かったです。日本{にほん}の 夏{なつ}は 私{わたし}の 国{くに}より 暑{あつ}いです。\n日本で 京都{きょうと}が いちばん 好きです。", "Hôm qua trời mưa và lạnh. Mùa hè Nhật nóng hơn nước tôi.\nỞ Nhật, tôi thích Kyoto nhất."], "13": ["来月{らいげつ}、休{やす}みが あります。私{わたし}は 京都{きょうと}へ 友達{ともだち}に 会{あ}いに 行{い}きたいです。\n新{あたら}しい かばんが ほしいです。京都で 買{か}い物{もの}したいです。", "Tháng sau tôi có kỳ nghỉ. Tôi muốn đến Kyoto để gặp bạn.\nTôi muốn có cái cặp mới, và muốn mua sắm ở Kyoto."], "14": ["今{いま}、雨{あめ}が 降{ふ}って います。すみません、かさを 貸{か}して ください。\n駅{えき}まで まっすぐ 行{い}って、右{みぎ}へ 曲{ま}がって ください。ミラーさんは 今 電話{でんわ}を かけて います。", "Bây giờ trời đang mưa. Xin lỗi, cho tôi mượn ô.\nHãy đi thẳng đến ga rồi rẽ phải. Anh Miller đang gọi điện."], "15": ["ここで 写真{しゃしん}を 撮{と}っても いいです。でも、たばこを 吸{す}っては いけません。\n私{わたし}は 結婚{けっこん}して います。大阪{おおさか}に 住{す}んで います。", "Ở đây được chụp ảnh. Nhưng không được hút thuốc.\nTôi đã kết hôn. Tôi đang sống ở Osaka."]};
-
+<script>
+/* ===== CHẾ ĐỘ DỊCH CÂU: 30 câu Việt→Nhật + 30 câu Nhật→Việt mỗi bài, có ô nhập bản dịch.
+   Thêm bài mới: TD[n]={vj:[[câu Việt, đáp án Nhật],...], jv:[[câu Nhật, đáp án Việt],...]}
+   Muốn có phần hướng dẫn riêng cho bài: thêm guide:[{h:"tiêu đề",t:"• ý 1\n• ý 2",ex:["JP{かな}|Việt"]}] ===== */
 (function(){
-var $r=function(i){return document.getElementById(i)},B=document.body,cur=1;
-function draw(){
-  var r=READ[cur];
-  $r("rchips").innerHTML=Object.keys(READ).map(function(n){return '<button type="button" data-n="'+n+'"'+(+n===cur?' class="on"':'')+'>Bài '+n+'</button>'}).join("");
-  $r("rtitle").textContent="Bài "+cur;$r("rjp").innerHTML=fmt(r[0]);
-  $r("rvi").innerHTML=fmt(r[1]);$r("rvi").hidden=true;$r("rtr").textContent="Xem bản dịch";
-  $r("rvl").innerHTML=V.filter(function(x){return x.l===cur}).map(function(x){return '<div><b>'+esc(x.k)+'</b> ('+esc(x.r)+') – '+esc(x.m)+'</div>'}).join("");$r("rvl").hidden=true;
+var TD={};
+TD[1]={vj:[
+["Anh Miller là nhân viên công ty IMC, còn chị Santos cũng là nhân viên công ty IMC.","ミラーさんは IMCの 社員です。サントスさんも IMCの 社員です。"],
+["Anh Watt là giáo viên Đại học Sakura, nhưng không phải là giáo viên Đại học Fuji.","ワットさんは さくら大学の 先生です。でも、富士大学の 先生じゃ ありません。"],
+["Tôi là sinh viên, còn anh Wang là kỹ sư của công ty điện lực Power.","わたしは 学生です。ワンさんは パワー電気の エンジニアです。"],
+["Chị Karina là người Indonesia và là sinh viên Đại học Fuji.","カリナさんは インドネシア人です。そして、富士大学の 学生です。"],
+["Xin lỗi, anh có phải là anh Miller của công ty IMC không?","失礼ですが、IMCの ミラーさんですか。"],
+["Vâng, tôi là Miller. Rất mong được anh giúp đỡ.","はい、ミラーです。どうぞ よろしく お願いします。"],
+["Xin lỗi, tên chị là gì ạ? Chị có phải là người Mỹ không?","失礼ですが、お名前は？ アメリカ人ですか。"],
+["Người kia là ai vậy? Là chị Sato, bác sĩ của bệnh viện Kobe.","あの 人は だれですか。― 神戸病院の 医者の 佐藤さんです。"],
+["Chị Sato là bác sĩ ở bệnh viện Kobe, còn anh Tanaka là nhân viên ngân hàng.","佐藤さんは 神戸病院の 医者です。田中さんは 銀行員です。"],
+["Anh Santos là người Brazil, và chị Maria cũng là người Brazil.","サントスさんは ブラジル人です。マリアさんも ブラジル人です。"],
+["Cô ấy bao nhiêu tuổi? Cô ấy 22 tuổi và là sinh viên đại học.","あの 人は 何歳ですか。― 22歳です。大学の 学生です。"],
+["Anh Matsumoto 55 tuổi và là nhà nghiên cứu của Đại học Sakura.","松本さんは 55歳です。さくら大学の 研究者です。"],
+["Tôi không phải là bác sĩ, tôi là nhân viên công ty.","わたしは 医者じゃ ありません。会社員です。"],
+["Anh Miller không phải là người Anh, anh ấy là người Mỹ.","ミラーさんは イギリス人じゃ ありません。アメリカ人です。"],
+["Chị Wang có phải là giáo viên không? Không, chị ấy là kỹ sư.","ワンさんは 先生ですか。― いいえ、先生じゃ ありません。エンジニアです。"],
+["Anh Santos là nhân viên ngân hàng, tôi cũng là nhân viên ngân hàng. Mong được giúp đỡ.","サントスさんは 銀行員です。わたしも 銀行員です。どうぞ よろしく。"],
+["Xin chào, tôi là Karina, đến từ Indonesia. Tôi là sinh viên Đại học Fuji.","はじめまして。カリナです。インドネシアから 来ました。富士大学の 学生です。"],
+["Anh Matsumoto có phải là giáo viên của Đại học Fuji không?","松本さんは 富士大学の 先生ですか。"],
+["Chị Yamada là người Nhật, nhưng chị ấy không phải là giáo viên.","山田さんは 日本人です。でも、先生じゃ ありません。"],
+["Người kia cũng là kỹ sư của công ty IMC phải không?","あの 人も IMCの エンジニアですか。"],
+["Tôi là Tanaka, nhân viên công ty điện lực Power. Rất mong được giúp đỡ.","田中です。パワー電気の 社員です。どうぞ よろしく お願いします。"],
+["Anh Watt và chị Maria đều là giáo viên.","ワットさんも マリアさんも 先生です。"],
+["Bạn có phải là sinh viên Đại học Sakura không? Vâng, tôi là sinh viên.","あなたは さくら大学の 学生ですか。― はい、学生です。"],
+["Người kia không phải là bác sĩ của bệnh viện Kobe, mà là nhân viên ngân hàng.","あの 人は 神戸病院の 医者じゃ ありません。銀行員です。"],
+["Người kia là ai vậy? Là anh Watt, giáo viên của Đại học Sakura.","あの 方は どなたですか。― さくら大学の 先生の ワットさんです。"],
+["Anh Santos 38 tuổi, còn chị Karina 20 tuổi.","サントスさんは 38歳です。カリナさんは 20歳です。"],
+["Xin lỗi, chị có phải là chị Wang, nhà nghiên cứu của Đại học Fuji không?","失礼ですが、富士大学の 研究者の ワンさんですか。"],
+["Không, tôi không phải là Wang. Tôi là Maria, nhân viên của công ty AKC.","いいえ、ワンじゃ ありません。AKCの 社員の マリアです。"],
+["Tôi là người Việt Nam, là kỹ sư và 28 tuổi. Mong được giúp đỡ.","わたしは ベトナム人です。エンジニアです。28歳です。どうぞ よろしく。"],
+["Anh Miller là nhân viên công ty IMC, nhưng anh ấy không phải là kỹ sư.","ミラーさんは IMCの 会社員です。でも、エンジニアじゃ ありません。"]
+],jv:[
+["わたしは マイク・ミラーです。アメリカから 来ました。IMCの 社員です。","Tôi là Mike Miller. Tôi đến từ Mỹ. Tôi là nhân viên công ty IMC."],
+["サントスさんは ブラジル人です。IMCの 社員じゃ ありません。銀行員です。","Anh Santos là người Brazil. Anh ấy không phải nhân viên IMC mà là nhân viên ngân hàng."],
+["あの 人は だれですか。― 神戸病院の 医者の 佐藤さんです。","Người kia là ai vậy? — Là chị Sato, bác sĩ của bệnh viện Kobe."],
+["失礼ですが、お名前は？ ― カリナです。富士大学の 学生です。","Xin lỗi, tên bạn là gì? — Tôi là Karina. Tôi là sinh viên Đại học Fuji."],
+["ワンさんは 研究者ですか。― いいえ、研究者じゃ ありません。エンジニアです。","Anh Wang là nhà nghiên cứu phải không? — Không, anh ấy không phải nhà nghiên cứu. Anh ấy là kỹ sư."],
+["ミラーさんは イギリス人じゃ ありません。ワットさんも イギリス人じゃ ありません。","Anh Miller không phải người Anh. Anh Watt cũng không phải người Anh."],
+["松本さんは 何歳ですか。― 45歳です。さくら大学の 先生です。","Anh Matsumoto bao nhiêu tuổi? — 45 tuổi. Anh ấy là giáo viên Đại học Sakura."],
+["はじめまして。田中です。パワー電気の 社員です。どうぞ よろしく。","Rất vui được gặp bạn. Tôi là Tanaka, nhân viên công ty điện lực Power. Mong được giúp đỡ."],
+["あなたは 学生ですか。― はい、富士大学の 学生です。マリアさんも 学生です。","Bạn là sinh viên phải không? — Vâng, tôi là sinh viên Đại học Fuji. Chị Maria cũng là sinh viên."],
+["山田さんは 日本人です。銀行員じゃ ありません。会社員です。","Chị Yamada là người Nhật. Chị ấy không phải nhân viên ngân hàng mà là nhân viên công ty."],
+["マリアさんは ブラジル人ですか。― はい、ブラジル人です。AKCの 社員です。","Chị Maria là người Brazil phải không? — Vâng, chị ấy là người Brazil. Chị ấy là nhân viên công ty AKC."],
+["あの 方は 神戸病院の 先生ですか。― いいえ、大学の 先生です。","Vị kia là bác sĩ của bệnh viện Kobe phải không? — Không, vị ấy là giáo viên đại học."],
+["サントスさんは 何歳ですか。― 38歳です。ミラーさんも 38歳です。","Anh Santos bao nhiêu tuổi? — 38 tuổi. Anh Miller cũng 38 tuổi."],
+["わたしは エンジニアじゃ ありません。さくら大学の 研究者です。","Tôi không phải là kỹ sư. Tôi là nhà nghiên cứu của Đại học Sakura."],
+["ワットさんは さくら大学の 先生です。イギリス人です。","Anh Watt là giáo viên Đại học Sakura. Anh ấy là người Anh."],
+["失礼ですが、あなたは パワー電気の ワンさんですか。","Xin lỗi, bạn có phải là anh Wang của công ty điện lực Power không?"],
+["いいえ、ワンじゃ ありません。IMCの ミラーです。","Không, tôi không phải là Wang. Tôi là Miller của công ty IMC."],
+["カリナさんは 20歳です。インドネシア人の 学生です。","Chị Karina 20 tuổi. Chị ấy là sinh viên người Indonesia."],
+["あの 人は 銀行員の 田中さんです。わたしは 銀行員じゃ ありません。","Người kia là anh Tanaka, nhân viên ngân hàng. Tôi không phải nhân viên ngân hàng."],
+["ミラーさんは 医者じゃ ありません。IMCの 社員です。サントスさんも 社員です。","Anh Miller không phải bác sĩ. Anh ấy là nhân viên công ty IMC. Anh Santos cũng là nhân viên."],
+["あなたは 会社員ですか。― いいえ、会社員じゃ ありません。学生です。","Bạn là nhân viên công ty phải không? — Không, tôi không phải nhân viên công ty. Tôi là sinh viên."],
+["ワンさんは 中国人です。パワー電気の エンジニアです。","Anh Wang là người Trung Quốc. Anh ấy là kỹ sư của công ty điện lực Power."],
+["山田さんは 神戸病院の 医者ですか。― はい、神戸病院の 医者です。","Chị Yamada là bác sĩ của bệnh viện Kobe phải không? — Vâng, chị ấy là bác sĩ của bệnh viện Kobe."],
+["マリアさんは 何歳ですか。― 25歳です。ブラジルから 来ました。","Chị Maria bao nhiêu tuổi? — 25 tuổi. Chị ấy đến từ Brazil."],
+["あの 人は だれですか。― さくら大学の 学生の カリナさんです。","Người kia là ai vậy? — Là chị Karina, sinh viên Đại học Sakura."],
+["わたしは ミラーです。IMCの 社員です。どうぞ よろしく お願いします。","Tôi là Miller, nhân viên công ty IMC. Rất mong được bạn giúp đỡ."],
+["佐藤さんも 田中さんも 銀行員です。","Cả chị Sato lẫn anh Tanaka đều là nhân viên ngân hàng."],
+["失礼ですが、お名前は？ ― サントスです。ブラジル人です。","Xin lỗi, tên anh là gì? — Tôi là Santos. Tôi là người Brazil."],
+["ワットさんは 先生ですか。― はい、イギリス人の 先生です。","Anh Watt là giáo viên phải không? — Vâng, anh ấy là giáo viên người Anh."],
+["松本さんは 研究者です。富士大学の 研究者じゃ ありません。さくら大学の 研究者です。","Anh Matsumoto là nhà nghiên cứu. Anh ấy không phải nhà nghiên cứu của Đại học Fuji mà là của Đại học Sakura."]
+]};
+TD[7]={
+guide:[
+{h:"1. Năm động từ – nhìn là nhớ",t:"• あげます (cho, tặng): người nói/người trong nhóm → người khác. Mẫu: N1(người) に N2 を あげます\n• もらいます (nhận): Mẫu: N1(người nhận) は N2(người cho) に／から N3 を もらいます\n• くれます (cho tôi/người nhà tôi): người khác → mình. Mẫu: N1 は わたしに N2 を くれます（Bài 24, học sớm để phân biệt）\n• 貸{か}します (cho mượn): N1(người) に N2 を 貸します\n• 借{か}ります (mượn): N1(người) に／から N2 を 借ります\n• Mẹo hướng: あげる・貸す = đồ đi RA khỏi mình; もらう・くれる・借りる = đồ đi VÀO mình.",ex:["わたしは 田中{たなか}さんに 花{はな}を あげました。|Tôi tặng anh Tanaka hoa.","わたしは 田中{たなか}さんに 花{はな}を もらいました。|Tôi nhận hoa từ anh Tanaka."]},
+{h:"2. Cặp đối ứng – cùng một sự việc, hai góc nhìn",t:"• A が B に あげる = B は A に／から もらう (B là chủ ngữ khi dùng もらう).\n• A が B に 貸す = B は A に／から 借りる.\n• Chủ ngữ là người làm hành động; người ở vị trí に là người còn lại.\n• Với あげます và 貸します, người nhận đứng sau に. Với もらいます và 借ります, người cho đứng sau に (hoặc から).",ex:["山田{やまだ}さんは ミラーさんに 辞書{じしょ}を 貸{か}しました。|Chị Yamada cho anh Miller mượn từ điển.","ミラーさんは 山田{やまだ}さんに 辞書{じしょ}を 借{か}りました。|Anh Miller mượn từ điển của chị Yamada."]},
+{h:"3. に hay から?",t:"• あげます・貸します・くれます: chỉ dùng に cho người nhận (không dùng から).\n• もらいます・借ります: dùng に hoặc から đều được.\n• Nếu người cho là công ty, trường, ngân hàng (tổ chức) thì nên dùng から: 会社{かいしゃ}から 借ります.\n• Cả 3 đều dùng を cho vật được cho/nhận/mượn.",ex:["わたしは 銀行{ぎんこう}から お金{かね}を 借{か}りました。|Tôi vay tiền của ngân hàng.","カリナさんは 先生{せんせい}に ペンを 借{か}りました。|Karina mượn bút của thầy."]},
+{h:"4. あげる hay くれる? (lỗi hay gặp nhất)",t:"• Người nhận là MÌNH hoặc người nhà mình → dùng くれます, không dùng あげます.\n• ✗ ミラーさんは わたしに 花を あげました。 ✓ ミラーさんは わたしに 花を くれました。\n• Cho người ngoài → あげます. Mình nhận từ người khác → もらいます (trung tính) hoặc くれます (thấy biết ơn, nhấn mạnh người đó chủ động cho).\n• Người cho là cấp trên/người lớn tuổi: sẽ có dạng kính ngữ (さしあげます・いただきます・くださいます) ở trình độ sau.",ex:["ミラーさんは わたしに 花{はな}を くれました。|Anh Miller đã tặng tôi hoa.","わたしは ミラーさんに 花{はな}を あげました。|Tôi đã tặng hoa cho anh Miller.","わたしは ミラーさんに 花{はな}を もらいました。|Tôi đã nhận hoa từ anh Miller."]},
+{h:"5. Câu hỏi, もう／まだ và từ đi kèm",t:"• だれに あげますか／もらいますか／貸しますか／借りますか。\n• もう 返しましたか。― はい、もう 返しました。／いいえ、まだです。\n• Trả lại: 返{かえ}します (trả lại đồ mượn). 貸す rồi mà chưa nhận lại thì dùng まだ 返して いません (Bài 14).\n• Cho mượn thì nói 貸します, hỏi xin mượn thì 貸して ください (Bài 14).",ex:["もう 辞書{じしょ}を 返{かえ}しましたか。|Bạn đã trả từ điển chưa?","いいえ、まだです。あした 返{かえ}します。|Chưa. Ngày mai tôi sẽ trả."]},
+{h:"6. Bảng chọn nhanh khi dịch từ tiếng Việt",t:"• \"Tặng / cho (người khác)\" → あげます\n• \"Được tặng / nhận\" → もらいます\n• \"(Ai đó) tặng cho tôi\" → くれます\n• \"Cho mượn / cho vay\" → 貸します\n• \"Mượn / vay\" → 借ります\n• Hỏi bản thân: ai là chủ ngữ? đồ đi ra hay đi vào? người nhận có phải là mình không?"}
+],
+vj:[
+["Hôm qua tôi cho chị Yamada mượn cuốn từ điển, và sáng nay chị ấy đã trả lại.","きのう 山田さんに 辞書を 貸しました。けさ 山田さんは 辞書を 返しました。"],
+["Tôi mượn máy ảnh của anh Miller để chụp ảnh gia đình.","わたしは ミラーさんに カメラを 借りました。家族の 写真を 撮りました。"],
+["Chị Karina đã nhận hoa từ bạn vào ngày sinh nhật.","カリナさんは 誕生日に 友達に 花を もらいました。"],
+["Tôi mượn máy tính của công ty để viết báo cáo.","会社から コンピューターを 借りました。それで レポートを 書きます。"],
+["Mẹ đã cho tôi một cái áo len, và tôi cũng đã tặng mẹ một cái khăn.","母は わたしに セーターを くれました。わたしも 母に スカーフを あげました。"],
+["Anh Wang cho tôi một cuốn sách tiếng Nhật, và tôi tặng anh ấy cái ô.","ワンさんは わたしに 日本語の 本を くれました。わたしは ワンさんに 傘を あげました。"],
+["Thầy Watt cho sinh viên mượn băng cát-xét, nhưng họ vẫn chưa trả.","ワットさんは 学生に カセットテープを 貸しました。でも、まだ 返して いません。"],
+["Bạn đã cho ai mượn cây bút bi? — Tôi cho bạn cùng lớp mượn.","ボールペンを だれに 貸しましたか。― クラスの 友達に 貸しました。"],
+["Tôi đã nhận danh thiếp của anh Tanaka, nhưng vẫn chưa đưa danh thiếp của tôi cho anh ấy.","田中さんに 名刺を もらいました。でも、まだ わたしの 名刺を あげて いません。"],
+["Chị Maria mượn ô của tôi, nên hôm nay tôi không có ô.","マリアさんは わたしの 傘を 借りました。それで、今日 わたしは 傘が ありません。"],
+["Ông Matsumoto đã tặng tôi quà từ Nhật, và tôi cũng tặng ông ấy quà từ Việt Nam.","松本さんは わたしに 日本の お土産を くれました。わたしも 松本さんに ベトナムの お土産を あげました。"],
+["Tôi mượn sách từ thư viện, còn chị ấy mượn từ điển của giáo viên.","わたしは 図書館から 本を 借りました。あの 人は 先生に 辞書を 借りました。"]
+],
+jv:[
+["わたしは 友達に 日本語の 本を あげました。友達は わたしに おいしい コーヒーを くれました。","Tôi tặng bạn một cuốn sách tiếng Nhật. Bạn đã tặng tôi cà phê ngon."],
+["ミラーさんは 会社の 人に 傘を 貸しました。その 人は あした 返します。","Anh Miller cho người trong công ty mượn ô. Người đó sẽ trả vào ngày mai."],
+["カリナさんは 先生から 辞書を 借りました。でも、まだ 返して いません。","Karina mượn từ điển của thầy. Nhưng vẫn chưa trả."],
+["だれに 花を もらいましたか。― 山田さんに もらいました。","Bạn nhận hoa từ ai vậy? — Tôi nhận từ chị Yamada."],
+["サントスさんは 家族に 時計を もらいました。","Anh Santos được gia đình tặng một cái đồng hồ."],
+["わたしは ワンさんに ノートを 貸しました。ワンさんは わたしに ボールペンを 貸しました。","Tôi cho anh Wang mượn vở. Anh Wang cho tôi mượn bút bi."],
+["田中さんは 銀行から お金を 借りました。","Anh Tanaka đã vay tiền của ngân hàng."],
+["先生は わたしに 本を くれました。わたしは 先生に 日本の お土産を あげました。","Thầy đã cho tôi một cuốn sách. Tôi đã tặng thầy quà từ Nhật."],
+["もう 山田さんに 鉛筆を 返しましたか。― いいえ、まだです。","Bạn đã trả bút chì cho chị Yamada chưa? — Chưa, vẫn chưa."],
+["母は わたしに 手紙を くれました。わたしは 母に 写真を 送りました。","Mẹ đã gửi cho tôi một lá thư. Tôi đã gửi ảnh cho mẹ."],
+["図書館から 本を 借りました。あした 返します。","Tôi đã mượn sách từ thư viện. Ngày mai tôi sẽ trả."],
+["だれが あなたに この カメラを くれましたか。― 会社の ミラーさんです。","Ai đã tặng bạn chiếc máy ảnh này? — Là anh Miller ở công ty."]
+]};
+var T=document.getElementById("trans"),dir=0,sv={};
+try{sv=JSON.parse(localStorage.getItem("mnn-trans")||"{}")}catch(e){}
+function put(){try{localStorage.setItem("mnn-trans",JSON.stringify(sv))}catch(e){}}
+function paint(){
+  var ns=selNums(),have=ns.filter(function(n){return TD[n]}),miss=ns.filter(function(n){return !TD[n]});
+  var o='<div class="tseg"><button data-d="0" class="'+(dir?'':'on')+'">Việt → Nhật</button><button data-d="1" class="'+(dir?'on':'')+'">Nhật → Việt</button></div>';
+  if(!have.length)o+='<div class="empty">Các bài đã chọn chưa có câu luyện dịch. Hiện có: bài '+Object.keys(TD).join(", ")+'.</div>';
+  have.forEach(function(n){
+    var D=TD[n],a=dir?D.jv:D.vj,L=LES[n-1];
+    o+='<div class="lgrp l'+n+'"><span>Bài '+n+' · '+esc(L.t)+'</span><span>'+a.length+' câu</span></div>';
+    if(D.guide)o+='<details open style="--lc:'+L.c+'"><summary>📖 Giải thích chi tiết: あげる · もらう · くれる · 貸す · 借りる</summary>'+D.guide.map(function(g){
+      return '<div class="gh">'+esc(g.h)+'</div>'+lis(g.t,"notes")+(g.ex||[]).map(function(e){return exHTML(e,null)}).join("")}).join("")+'</details>';
+    a.forEach(function(p,i){
+      var k=n+"-"+dir+"-"+i;
+      o+='<div class="tq" style="--lc:'+L.c+'"><div class="tn">CÂU '+(i+1)+'/'+a.length+'</div><div class="tp">'+esc(p[0])+'</div>'+
+      '<textarea data-k="'+k+'" placeholder="Nhập bản dịch..." lang="'+(dir?'vi':'ja')+'" spellcheck="false" autocapitalize="off">'+esc(sv[k]||"")+'</textarea>'+
+      '<div class="trow"><button data-a="show">Xem đáp án</button><button data-a="clr">Xóa</button></div><div class="ta">'+esc(p[1])+'</div></div>';
+    });
+  });
+  if(miss.length&&have.length)o+='<p class="tnote">Chưa có câu luyện dịch: bài '+miss.join(", ")+'.</p>';
+  T.innerHTML=o;
 }
-function go(n){cur=Math.max(1,Math.min(15,n));draw()}
-function show(){
-  var q=document.getElementById("qzbtn");
-  if(B.classList.contains("quizmode"))document.querySelector("[data-view=card]").click();
-  B.classList.add("readmode");$r("reading").hidden=false;
-  document.querySelectorAll("#views button").forEach(function(b){b.classList.toggle("on",b.id==="rdbtn")});draw();window.scrollTo(0,0);
-}
-function hide(){B.classList.remove("readmode");$r("reading").hidden=true;$r("rdbtn").classList.remove("on")}
-$r("rdbtn").onclick=show;
-document.querySelectorAll("[data-view]").forEach(function(b){b.addEventListener("click",hide)});
-$r("qzbtn").addEventListener("click",hide);
-$r("rchips").onclick=function(e){var n=e.target.getAttribute("data-n");if(n)go(+n)};
-$r("rtr").onclick=function(){var h=$r("rvi").hidden;$r("rvi").hidden=!h;this.textContent=h?"Ẩn bản dịch":"Xem bản dịch"};
-$r("rvo").onclick=function(){$r("rvl").hidden=!$r("rvl").hidden};
-$r("rprev").onclick=function(){go(cur-1)};$r("rnext").onclick=function(){go(cur+1)};
-window.addEventListener("keydown",function(e){
-  if(!B.classList.contains("readmode")||e.ctrlKey||e.metaKey||e.altKey)return;
-  var t=e.target.tagName;if(t==="INPUT"||t==="TEXTAREA"||t==="SELECT")return;
-  if(e.key==="ArrowRight"){go(cur+1);e.stopPropagation();e.preventDefault()}
-  else if(e.key==="ArrowLeft"){go(cur-1);e.stopPropagation();e.preventDefault()}
-  else if(e.key===" "||e.key==="Enter"){e.stopPropagation()}
-},true);
-})();
-
-(function(){
-var KEY="minna_notes_v1",notes=[];
-try{notes=JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(notes))}catch(e){}}
-var $n=function(i){return document.getElementById(i)};
-var sel=$n("ntles");for(var n=1;n<=15;n++)sel.innerHTML+='<option value="'+n+'">Bài '+n+'</option>';
-$n("ntdate").value=new Date().toISOString().slice(0,10);
-function draw(){
-  $n("ntlist").innerHTML=notes.length?notes.slice().reverse().map(function(x){
-    return '<div class="nti"><button class="x" data-id="'+x.id+'">✕</button><b>Bài '+x.l+'</b> · '+esc(x.d)+'<pre>'+esc(x.t)+'</pre></div>'}).join(""):'<p class="rhint">Chưa có ghi chú nào.</p>';
-}
-$n("ntbtn").onclick=function(){var p=$n("ntpanel");p.hidden=!p.hidden;if(!p.hidden)draw()};
-$n("ntclose").onclick=function(){$n("ntpanel").hidden=true};
-$n("ntsave").onclick=function(){var t=$n("ntxt").value.trim();if(!t)return;
-  notes.push({id:Date.now(),l:sel.value,d:$n("ntdate").value,t:t});save();$n("ntxt").value="";draw()};
-$n("ntlist").onclick=function(e){var id=e.target.getAttribute("data-id");if(!id)return;
-  notes=notes.filter(function(x){return String(x.id)!==id});save();draw()};
-$n("ntexp").onclick=function(){
-  var txt=notes.map(function(x){return "Bài "+x.l+" – "+x.d+"\n"+x.t}).join("\n\n---\n\n");
-  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/plain"}));a.download="ghi-chu-minna.txt";a.click()};
-})();
-
-(function(){
-var p=document.getElementById("ntpanel"),b=document.getElementById("ntbtn"),big=document.getElementById("ntbig");
-big.onclick=function(){var on=p.classList.toggle("big");big.textContent=on?"⤡ Thu nhỏ":"⤢ Phóng to"};
-function tog(){b.click()}
-window.addEventListener("keydown",function(e){
-  var t=(e.target.tagName||"");
-  if(e.key==="Escape"&&!p.hidden){p.hidden=true;return}
-  if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)&&e.target.id==="ntxt"){document.getElementById("ntsave").click();return}
-  if((e.key==="n"||e.key==="N")&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&t!=="INPUT"&&t!=="TEXTAREA"&&t!=="SELECT"){e.preventDefault();e.stopPropagation();tog()}
-},true);
+T.addEventListener("click",function(e){
+  var d=e.target.closest("[data-d]");if(d){dir=+d.dataset.d;paint();return}
+  var b=e.target.closest("[data-a]");if(!b)return;
+  var q=b.closest(".tq"),an=q.querySelector(".ta");
+  if(b.dataset.a==="show"){an.classList.toggle("show");b.textContent=an.classList.contains("show")?"Ẩn đáp án":"Xem đáp án"}
+  else{var t=q.querySelector("textarea");t.value="";sv[t.dataset.k]="";put();an.classList.remove("show");q.querySelector("[data-a=show]").textContent="Xem đáp án"}
+});
+T.addEventListener("input",function(e){var t=e.target;if(t.dataset&&t.dataset.k){sv[t.dataset.k]=t.value;put()}});
+function enter(){document.body.classList.add("quizmode");document.getElementById("quiz").hidden=true;T.hidden=false;
+  document.querySelectorAll("#views button").forEach(function(b){b.classList.toggle("on",b.id==="tzbtn")});paint();window.scrollTo(0,0)}
+function leave(){T.hidden=true}
+document.getElementById("tzbtn").onclick=enter;
+document.querySelectorAll("[data-view]").forEach(function(b){b.addEventListener("click",leave)});
+document.getElementById("qzbtn").addEventListener("click",leave);
+document.querySelector(".panel").addEventListener("click",function(){setTimeout(function(){if(!T.hidden)paint()},0)});
 })();
 </script>
+<script>document.querySelector(".hero").appendChild(document.getElementById("views"))</script>
 </body>
 </html>
