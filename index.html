@@ -519,6 +519,138 @@ body.quizmode .nav{display:none!important}
 #tools .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--soft);padding:4px;border-radius:14px;margin-bottom:12px}
 #tools .tabs button{border:0;background:transparent;color:var(--mute);padding:11px 2px;border-radius:11px;font:inherit;font-weight:800;font-size:.9rem}
 #tools .tabs button.on{background:var(--card);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.12)}
+
+/* ================================================================
+   RESPONSIVE v2 – sửa lỗi tràn ngang, màn hình thấp, nút Ghi chú
+   (khối này đặt cuối cùng để ghi đè các quy tắc phía trên)
+   ================================================================ */
+html,body{max-width:100%;overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+img,svg,video,canvas{max-width:100%;height:auto}
+.app,.panel,.hero,#stage,#quiz,#trans,#tools,#reading{min-width:0}
+pre,code{white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* --- 6 chế độ học: luôn vừa màn hình, không bao giờ đẩy trang tràn ngang --- */
+#views{display:flex;flex-wrap:wrap;max-width:100%;gap:2px}
+#views button{white-space:nowrap}
+
+/* --- Bài đọc: không còn khung trống của bảng điều khiển --- */
+body.readmode .panel{display:none}
+
+/* --- Nút Ghi chú nổi: không che nội dung, panel không vượt khỏi màn hình --- */
+#ntbtn{right:max(14px,env(safe-area-inset-right));bottom:calc(24px + env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:6px;min-height:44px}
+#ntpanel{right:max(14px,env(safe-area-inset-right));bottom:calc(80px + env(safe-area-inset-bottom));
+  max-height:calc(100vh - 100px - env(safe-area-inset-bottom))}
+@supports (height:1dvh){#ntpanel{max-height:calc(100dvh - 100px - env(safe-area-inset-bottom))}}
+#ntpanel .r{flex-wrap:wrap}
+#ntpanel input[type=date],#ntpanel select,#ntpanel textarea{font-size:16px}
+#ntpanel.big{inset:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));width:auto;max-height:none}
+
+/* --- Máy tính (> 900px): thẻ vừa khít một màn hình, thanh điều khiển luôn trong tầm mắt --- */
+@media (min-width:901px){
+  @supports (height:1dvh){.card{min-height:clamp(300px,calc(100dvh - 380px),560px)}}
+  .nav{position:sticky;bottom:0;z-index:20;margin:14px 0 0;padding:10px 0 calc(10px + env(safe-area-inset-bottom));
+    background:linear-gradient(transparent,var(--bg) 35%)}
+}
+@media (min-width:1280px){
+  .app{max-width:1180px}
+  .hero{margin-bottom:20px}
+  h1{font-size:1.15rem}
+}
+
+/* --- Máy tính bảng & điện thoại (<= 900px): nút Ghi chú nằm trên thanh điều hướng đáy --- */
+@media (max-width:900px){
+  body:not(.quizmode):not(.readmode) #ntbtn{bottom:calc(86px + env(safe-area-inset-bottom))}
+  body:not(.quizmode):not(.readmode) #ntpanel{bottom:calc(140px + env(safe-area-inset-bottom));
+    max-height:calc(100vh - 160px - env(safe-area-inset-bottom))}
+  #reading,#quiz,#trans,#tools{padding-bottom:72px}
+}
+
+/* --- Điện thoại (<= 640px) --- */
+@media (max-width:640px){
+  /* 6 chế độ xếp lưới 3 × 2 – đủ to để chạm, không tràn */
+  #views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;width:100%}
+  #views button{white-space:normal;line-height:1.2;font-size:.84rem;padding:8px 2px;min-height:40px;overflow-wrap:anywhere}
+  /* nút Ghi chú gọn: chỉ còn biểu tượng */
+  #ntbtn{width:48px;height:48px;padding:0;justify-content:center;font-size:1.25rem;opacity:.92}
+  #ntbtn .ntl{display:none}
+  /* panel ghi chú thành bảng trượt từ dưới lên */
+  #ntpanel,body:not(.quizmode):not(.readmode) #ntpanel{left:0;right:0;bottom:0;width:auto;border-radius:18px 18px 0 0;
+    padding:14px max(14px,env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));
+    max-height:88vh;box-shadow:0 -10px 40px rgba(0,0,0,.35);z-index:45}
+  @supports (height:1dvh){#ntpanel,body:not(.quizmode):not(.readmode) #ntpanel{max-height:88dvh}}
+  #ntpanel textarea{min-height:160px}
+  #ntpanel .r button{flex:1 1 auto;min-height:44px}
+  /* bài đọc: dãy bài trượt ngang thay vì chiếm 4 dòng */
+  .rchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px;margin-right:-10px}
+  .rchips::-webkit-scrollbar{display:none}
+  .rchips button{flex:none}
+  .rcard{padding:14px;border-radius:14px}
+  .rjp{font-size:1.2rem;line-height:2.25;padding:12px}
+  .rnav .rb,.ract .rb{flex:1 1 auto;min-height:44px}
+  /* dịch câu / công cụ */
+  #trans .tq,#tools .tq{padding:12px}
+  #trans .tp,#tools .tp{font-size:1.02rem}
+  #tools .tabs button{font-size:.82rem;padding:10px 2px}
+  /* danh sách xem nhanh: chữ dài không đẩy khung */
+  .vrow>*{min-width:0}
+  .lgrp{flex-wrap:wrap}
+}
+
+/* --- Điện thoại rất nhỏ (<= 360px, ví dụ iPhone SE, Galaxy mini) --- */
+@media (max-width:360px){
+  .app{padding-left:max(8px,env(safe-area-inset-left));padding-right:max(8px,env(safe-area-inset-right))}
+  .logo{width:36px;height:36px;font-size:19px}
+  .hero p{display:none}
+  .seg button{font-size:.8rem}
+  .seg button small{font-size:.6rem}
+  #views button{font-size:.78rem}
+  .tbtog span{display:none}
+  .card{padding:24px 10px 16px}
+  .word{font-size:clamp(2.2rem,12vw,3rem)}
+  .kanjibox{font-size:clamp(4.5rem,26vw,6rem);padding:10px 18px}
+  .nav{gap:6px}
+  .nav .round{width:48px;height:48px}
+  .nav .flipb{padding:8px 10px}
+  .nav .known{font-size:.74rem}
+  .qj.big{font-size:3.2rem}
+}
+
+/* --- Màn hình thấp: điện thoại xoay ngang, cửa sổ laptop thu nhỏ --- */
+@media (max-height:520px) and (orientation:landscape){
+  .app{padding-top:max(8px,env(safe-area-inset-top))}
+  .hero{margin:0 0 8px;gap:8px 12px}
+  .hero p{display:none}
+  .logo{width:34px;height:34px;font-size:18px}
+  .hero>div:nth-child(2){flex:0 1 auto;min-width:0}
+  #views{flex:1 1 auto;display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:auto}
+  #views::-webkit-scrollbar{display:none}
+  #views button{flex:none;white-space:nowrap;min-height:36px;padding:5px 12px}
+  .panel{padding:8px;gap:8px}
+  .seg button{min-height:40px;padding:4px 2px}
+  .lbtn{min-height:40px}
+  /* gom công cụ vào nút "Tùy chọn" giống điện thoại dọc */
+  .tbtog{display:inline-flex;min-height:40px;padding:0 12px}
+  .panel:not(.tbopen) .toolbar{display:none}
+  .panel.tbopen .tbtog{background:var(--accent);color:var(--on);border-color:var(--accent)}
+  .lrow .lbl{display:none}
+  .statline{margin:8px 4px 4px}
+  .card{min-height:0;padding:22px 18px 16px}
+  .word{font-size:clamp(2rem,9vh,3rem);line-height:1.5}
+  .kanjibox{font-size:clamp(3.5rem,22vh,5rem);padding:6px 16px}
+  .front{gap:8px}
+  #ntbtn,body:not(.quizmode):not(.readmode) #ntbtn{width:44px;height:44px;min-height:44px;padding:0;justify-content:center;bottom:calc(68px + env(safe-area-inset-bottom))}
+  #ntbtn .ntl{display:none}
+  body.quizmode #ntbtn,body.readmode #ntbtn{bottom:calc(12px + env(safe-area-inset-bottom))}
+  #ntpanel,body:not(.quizmode):not(.readmode) #ntpanel{top:max(8px,env(safe-area-inset-top));bottom:max(8px,env(safe-area-inset-bottom));max-height:none;left:auto;right:max(8px,env(safe-area-inset-right));width:min(560px,calc(100vw - 16px));border-radius:14px}
+  #ntpanel textarea{min-height:90px}
+}
+
+/* --- Màn hình rất rộng / TV --- */
+@media (min-width:1800px){
+  body{font-size:18px}
+  .app{max-width:1320px}
+}
 </style>
 </head>
 <body>
@@ -2454,7 +2586,7 @@ document.addEventListener("keydown",e=>{
 })();
 </script>
 
-<button type="button" id="ntbtn">📝 Ghi chú</button>
+<button type="button" id="ntbtn" aria-label="Ghi chú" title="Ghi chú (phím N)">📝<span class="ntl">Ghi chú</span></button>
 <div id="ntpanel" hidden>
   <h3>📝 Ghi chú buổi học</h3>
   <div class="r"><select id="ntles"></select><input type="date" id="ntdate"></div>
